@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T19:06:03.994575+00:00",
-  "updated_at_text": "2026-12-20 19:06 UTC",
-  "count": 79,
+  "updated_at": "2026-12-20T23:07:00.178205+00:00",
+  "updated_at_text": "2026-12-20 23:07 UTC",
+  "count": 68,
   "sources": [
     "المشهد اليمني",
     "يمن مونيتور",
@@ -16,9 +16,33 @@
   ],
   "articles": [
     {
-      "title": "مقتل مسنّة حاولت وداع ابنها وتوثيق 1093 انتهاكاً حوثياً في تعز",
+      "title": "الطيران لا يغادر سماء تعز.. تعرّف على خسائر الحوثيين من الغارات الجوية في أسبوع",
+      "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191597?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d8%25b7%25d9%258a%25d8%25b1%25d8%25a7%25d9%2586-%25d9%2584%25d8%25a7-%25d9%258a%25d8%25ba%25d8%25a7%25d8%25af%25d8%25b1-%25d8%25b3%25d9%2585%25d8%25a7%25d8%25a1-%25d8%25aa%25d8%25b9%25d8%25b2-%25d8%25aa%25d8%25b9%25d8%25b1%25d9%2591%25d9%2581-%25d8%25b9%25d9%2584%25d9%2589-%25d8%25ae%25d8%25b3",
+      "summary": "يمن مونيتور/ رصد خاص كثّف الطيران الحربي غاراته الجوية في جبهات محافظة تعز (جنوب غربي اليمن) خلال الأيام الماضية، إذ شنّ أكثر من 400 غارة أسفرت عن مقتل ما يزيد على ألف من عناصر جماعة الحوثي وتدمير وإعطاب عشرات الآليات والأسلحة. يأتي ذلك بالتزامن مع اندلاع معارك هي الأعنف منذ التصعيد العسكري الذي بدأ",
+      "source": "يمن مونيتور",
+      "published": "Sun, 20 Dec 2026 22:15:52 +0000",
+      "category": "عاجل"
+    },
+    {
+      "title": "قتيل وجرحى في إطلاق نار ببيروت عقب مظاهرة لحزب الله",
+      "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191595?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2582%25d8%25aa%25d9%258a%25d9%2584-%25d9%2588%25d8%25ac%25d8%25b1%25d8%25ad%25d9%2589-%25d9%2581%25d9%258a-%25d8%25a5%25d8%25b7%25d9%2584%25d8%25a7%25d9%2582-%25d9%2586%25d8%25a7%25d8%25b1-%25d8%25a8%25d8%25a8%25d9%258a%25d8%25b1%25d9%2588%25d8%25aa-%25d8%25b9%25d9%2582%25d8%25a8-%25d9%2585%25d8%25b8%25d8%25a7%25d9%2587",
+      "summary": "يمن مونيتور/ قسم الأخبار/ عربي قُتل شخص وأُصيب آخرون بجروح، اليوم الأحد، جراء إطلاق نار وقع في منطقة &#8220;الكولا&#8221; بالعاصمة اللبنانية بيروت، تزامن مع مغادرة أنصار &#8220;حزب الله&#8221; المنطقة عقب مشاركتهم في احتجاجات وسط المدينة. وأعلن الجيش اللبناني، في بيان نشره عبر منصة &#8220;إكس&#8221;",
+      "source": "يمن مونيتور",
+      "published": "Sun, 20 Dec 2026 21:20:29 +0000",
+      "category": "سياسة"
+    },
+    {
+      "title": "سلطات تعز: الحوثيون ارتكبوا مذبحة بحق مدنيين في «دُبة» ونطالب بتدخل عاجل",
+      "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191590?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25b3%25d9%2584%25d8%25b7%25d8%25a7%25d8%25aa-%25d8%25aa%25d8%25b9%25d8%25b2-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%2588%25d9%2586-%25d8%25a7%25d8%25b1%25d8%25aa%25d9%2583%25d8%25a8%25d9%2588%25d8%25a7-%25d9%2585%25d8%25b0%25d8%25a8%25d8%25ad%25d8%25a9-%25d8%25a8%25d8%25ad%25d9%2582-%25d9%2585",
+      "summary": "يمن مونيتور/ قسم الأخبار قالت السلطة المحلية في محافظة تعز (جنوب غربي اليمن)، الأحد، إن جماعة الحوثي ارتكبت &#8220;مذبحة مروعة&#8221; بحق المدنيين في قرية &#8220;دُبة&#8221; بعزلة الأقروض في مديرية المسراخ، مطالبةً بتدخل عاجل لحماية السكان. وذكرت السلطة المحلية، في بيان لها، أنها وثقت عمليات إعدام م",
+      "source": "يمن مونيتور",
+      "published": "Sun, 20 Dec 2026 19:18:34 +0000",
+      "category": "عاجل"
+    },
+    {
+      "title": "(تحديث) ارتفاع حصيلة ضحايا تعز إلى 3 قتلى و6 جرحى وسط 1093 انتهاكاً حوثياً",
       "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191585?utm_source=rss&utm_medium=rss&utm_campaign=%25d9%2585%25d9%2582%25d8%25aa%25d9%2584-%25d9%2585%25d8%25b3%25d9%2586%25d9%2591%25d8%25a9-%25d8%25ad%25d8%25a7%25d9%2588%25d9%2584%25d8%25aa-%25d9%2588%25d8%25af%25d8%25a7%25d8%25b9-%25d8%25a7%25d8%25a8%25d9%2586%25d9%2587%25d8%25a7-%25d9%2588%25d8%25aa%25d9%2588%25d8%25ab%25d9%258a%25d9%2582-1093-%25d8%25a7%25d9%2586",
-      "summary": "يمن مونيتور/ قسم الأخبار قُتلت مسنّة وأُصيب مدني آخر، اليوم الأحد، جراء قصف ورصاص جماعة الحوثي المسلحة في مناطق متفرقة بمحافظة تعز، جنوب غربي اليمن، في وقت وثّقت فيه شبكة حقوقية ارتكاب الجماعة أكثر من ألف انتهاك بحق المدنيين خلال أسبوع واحد. وقال مكتب شؤون الحصار في تعز (حكومي)، إن مسنّة تُدعى خوزرا",
+      "summary": "يمن مونيتور/ قسم الأخبار ارتفعت إحصائية ضحايا القصف ورصاص جماعة الحوثي المسلحة في محافظة تعز، جنوب غربي اليمن، اليوم الأحد، إلى ثلاثة قتلى وستة جرحى من المدنيين، بينهم أطفال ونساء، في وقت وثّقت فيه شبكة حقوقية ارتكاب الجماعة أكثر من ألف انتهاك بحق المدنيين خلال أسبوع واحد. وفي أحدث حصيلة للضحايا، أف",
       "source": "يمن مونيتور",
       "published": "Sun, 20 Dec 2026 17:31:34 +0000",
       "category": "سياسة"
@@ -69,110 +93,6 @@
       "summary": "حذّر المركز الوطني للأرصاد والإنذار المبكر في اليمن، الأحد، من طقس بارد إلى شديد البرودة في المرتفعات الجبلية، إلى جانب موجة غبار واسع الانتشار ستؤثر على عدد من المحافظات خلال الـ24 ساعة القادمة.\nThe post الأرصاد اليمني يحذر من موجة برد شديدة وغبار واسع الانتشار خلال الساعات المقبلة appeared first o",
       "source": "يمن مونيتور",
       "published": "Sun, 20 Dec 2026 09:25:43 +0000",
-      "category": "سياسة"
-    },
-    {
-      "title": "عدن.. أحكام بالإعدام والبراءة في قضية اغتيال الدكتور عبدالرحمن الشاعر",
-      "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191562?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25b9%25d8%25af%25d9%2586-%25d8%25a3%25d8%25ad%25d9%2583%25d8%25a7%25d9%2585-%25d8%25a8%25d8%25a7%25d9%2584%25d8%25a5%25d8%25b9%25d8%25af%25d8%25a7%25d9%2585-%25d9%2588%25d8%25a7%25d9%2584%25d8%25a8%25d8%25b1%25d8%25a7%25d8%25a1%25d8%25a9-%25d9%2581%25d9%258a-%25d9%2582%25d8%25b6%25d9%258a%25d8%25a9-%25d8%25a7%25d8%25ba",
-      "summary": "قضت المحكمة الجزائية المتخصصة في العاصمة اليمنية المؤقتة عدن بإعدام ستة متهمين في قضية اغتيال التربوي الدكتور عبدالرحمن الشاعر، فيما حكمت ببراءة اثنين آخرين.\nThe post عدن.. أحكام بالإعدام والبراءة في قضية اغتيال الدكتور عبدالرحمن الشاعر appeared first on يمن مونيتور.",
-      "source": "يمن مونيتور",
-      "published": "Sun, 20 Dec 2026 08:24:58 +0000",
-      "category": "سياسة"
-    },
-    {
-      "title": "استراتيجية جديدة تحد من سرطان نخاع العظم",
-      "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191559?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d8%25b3%25d8%25aa%25d8%25b1%25d8%25a7%25d8%25aa%25d9%258a%25d8%25ac%25d9%258a%25d8%25a9-%25d8%25ac%25d8%25af%25d9%258a%25d8%25af%25d8%25a9-%25d8%25aa%25d8%25ad%25d8%25af-%25d9%2585%25d9%2586-%25d8%25b3%25d8%25b1%25d8%25b7%25d8%25a7%25d9%2586-%25d9%2586%25d8%25ae%25d8%25a7%25d8%25b9-%25d8%25a7%25d9%2584%25d8%25b9",
-      "summary": "كشفت دراسة جديدة أن إضافة دواء رابع إلى علاج مرضى الورم النقوي المتعدد أحد أنواع سرطانات الدم التي تصيب نخاع العظم، قد تساعد على تحقيق نتائج أفضل.\nThe post استراتيجية جديدة تحد من سرطان نخاع العظم appeared first on يمن مونيتور.",
-      "source": "يمن مونيتور",
-      "published": "Sun, 20 Dec 2026 07:38:30 +0000",
-      "category": "سياسة"
-    },
-    {
-      "title": "التحالف: مزاعم الحوثيين بشأن إخلاء مدارس خاضعة لسيطرتهم لا أساس لها من الصحة",
-      "link": "https://www.yemenmonitor.com/Details/ArtMID/908/ArticleID/191556?utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a7%25d9%2584%25d8%25aa%25d8%25ad%25d8%25a7%25d9%2584%25d9%2581-%25d9%2585%25d8%25b2%25d8%25a7%25d8%25b9%25d9%2585-%25d8%25a7%25d9%2584%25d8%25ad%25d9%2588%25d8%25ab%25d9%258a%25d9%258a%25d9%2586-%25d8%25a8%25d8%25b4%25d8%25a3%25d9%2586-%25d8%25a5%25d8%25ae%25d9%2584%25d8%25a7%25d8%25a1-%25d9%2585%25d8%25af%25d8%25a7",
-      "summary": "نفى المتحدث الرسمي باسم قوات التحالف لدعم الشرعية في اليمن، اللواء الركن تركي المالكي، صحة المزاعم التي تروج لها مليشيا الحوثي الإرهابية بشأن صدور بيان تحذيري من التحالف يستهدف إخلاء عدد من المدارس في مناطق سيطرة الجماعة.\nThe post التحالف: مزاعم الحوثيين بشأن إخلاء مدارس خاضعة لسيطرتهم لا أساس لها م",
-      "source": "يمن مونيتور",
-      "published": "Sun, 20 Dec 2026 07:20:34 +0000",
-      "category": "سياسة"
-    },
-    {
-      "title": "منظمة تحذر من استمرار توقف عمل مركز الأطراف بتعز",
-      "link": "https://alsahwayemen.net/p-101416",
-      "summary": "حذرت منظمة «الإنسانية والإدماج» من أن تأخّر جلسات العلاج الطبيعي لمصابي الحرب وتركيب الأطراف الصناعية لمن فقدوا أطرافهم قد يؤدي إلى إعاقات دائمة، في ظل تضرّر مركز الأطراف الصناعية والعلاج الطبيعي بمستشفى الثورة العام في تعز جراء القصف الحوثي.    وقالت المنظمة، إن خدمات تركيب الأطراف الصناعية وتوفير",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 17:48:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "بمشاركة 96 مدربا.. اتحاد كرة القدم اليمني يختتم ورشة \"نموذج اللعب\" وتطوير الهوية الفنية",
-      "link": "https://alsahwayemen.net/p-101415",
-      "summary": "اختتم الاتحاد اليمني لكرة القدم، ورشة &quot;نموذج اللعب&quot; وتطوير الهوية الفنية، بمشاركة 96 مدربا، بهدف تطوير منظومة العمل الفني ورفع كفاءة الكوادر التدريبية للمنتخبات الوطنية.    وقال اتحاد كرة القدم، إن إدارته الفنية، اختتمت ورشة العمل الفنية المتخصصة بعنوان «نموذج اللعب» (THE GAME MODEL)،",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 17:09:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "مليشيا الحوثي تواصل استخدام إب منصة لإطلاق الصواريخ الباليستية باتجاه تعز",
-      "link": "https://alsahwayemen.net/p-101414",
-      "summary": "واصلت مليشيا الحوثي الإرهابية، استخدام محافظة إب، كمنصة لإطلاق صواريخها الباليستية صوب محافظة تعز، وسط استياء شعبي واسع جراء استخدام المدنيين دروعا بشرية.    وقالت مصادر محلية إن مليشيا الحوثي أطلقت في وقت متأخر من مساء أمس، نحو خمسة صواريخ متفرقة من مرتفعات عدة بمحافظة إب وسط اليمن، صوب محافظ",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 16:44:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "الجيش يعلن استعادة مواقع مرتفعة في صبر وتحييد أكثر من 200 من عناصر الحوثي بتعز",
-      "link": "https://alsahwayemen.net/p-100414",
-      "summary": "أعلن الناطق الرسمي باسم القوات المسلحة اليمنية، العقيد الركن ماجد النزيلي، أن قوات الجيش، مسنودة بالمقاومة الشعبية، أحكمت السيطرة على مواقع مرتفعة في جبهات جبل صبر بتعز، وأحبطت محاولات تسلل غربي المدينة.   وقال إن العمليات في محور تعز أسفرت عن تحييد 207 من عناصر مليشيا الحوثي وقياداتها الميدانية، في",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 14:51:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "أكثر من 3 آلاف عملية جراحية مجانية في تعز بتمويل سعودي",
-      "link": "https://alsahwayemen.net/p-100413",
-      "summary": "انطلقت في هيئة مستشفى الثورة العام بتعز مشاريع طبية تطوعية تستهدف إجراء 3,050 عملية جراحية تخصصية مجانية، بتمويل من مركز الملك سلمان للإغاثة والأعمال الإنسانية.    وتنفّذ المشاريع الجمعية الدولية لرعاية ضحايا الحروب والكوارث «الأمين»، بإشراف إدارة المخيمات الطبية بوزارة الصحة العامة والسكان، وبالت",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 13:23:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "تقرير حقوقي يوثق 1,093 انتهاكا حوثيا في تعز منذ مطلع الشهر الجاري",
-      "link": "https://alsahwayemen.net/p-100412",
-      "summary": "وثّقت الشبكة اليمنية للحقوق والحريات 1,093 جريمة وانتهاكًا قالت إن مليشيا الحوثي ارتكبتها بحق المدنيين والأعيان المدنية في محافظة تعز، بين 11 و18 ديسمبر 2026. وبحسب التقرير، أسفر القصف والقنص عن مقتل 31 مدنيًا، بينهم 8 أطفال و4 نساء، وإصابة 118 آخرين، بينهم 38 طفلًا و19 امرأة.    وسجّل التقرير تضر",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 12:50:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "الجزائية المتخصصة بعدن تصدر حكما بالإعدام بحق 6 متهمين في اغتيال الشاعر",
-      "link": "https://alsahwayemen.net/p-100411",
-      "summary": "أصدرت المحكمة الجزائية المتخصصة في العاصمة المؤقتة عدن، اليوم الأحد، أحكاماً بالإعدام بحق ستة متهمين في قضية اغتيال التربوي ورئيس مجلس إدارة مدارس النورس، الدكتور عبدالرحمن الشاعر، فيما قضت ببراءة متهمين اثنين، وذلك بعد استكمال إجراءات المحاكمة.    وقضت المحكمة بإعدام ثلاثة متهمين قصاصاً، هم قائد",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 11:41:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "التحالف: مليشيا الحوثي استهدفت شركة غاز في جدة وسنرد بحزم",
-      "link": "https://alsahwayemen.net/p-100410",
-      "summary": "أعلن تحالف دعم الشرعية في اليمن، الأحد، تعرض شركة «خزين للغاز» في مدينة جدة لهجوم شنّته مليشيا الحوثي.   وقال المتحدث باسم التحالف، اللواء الركن تركي المالكي، إن الجهات المختصة باشرت التعامل مع الموقع، فيما لم يوضح البيان الأولي ما إذا كان الهجوم قد أسفر عن إصابات أو أضرار مادية.    وتوعّد التحالف",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 10:24:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "التحالف ينفي إصدار تحذير بإغلاق مدارس في مناطق سيطرة مليشيا الحوثي",
-      "link": "https://alsahwayemen.net/p-100409",
-      "summary": "نفى تحالف دعم الشرعية في اليمن، الأحد، إصدار أي تحذيرات بإخلاء مدارس في المناطق الخاضعة لسيطرة مليشيا الحوثي، ردًا على ما روّجت له المليشيا بشأن صدور تحذيرات تمهيدًا لاستهدافها.    وقال المتحدث باسم التحالف، اللواء الركن تركي المالكي، إن تلك المزاعم لا أساس لها، داعيًا إلى تحري الدقة والرجوع إلى الم",
-      "source": "الصحوة نت",
-      "published": "Sun, 20 Dec 2026 10:16:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "ندوة في الرياض تستعرض أوجه التشابه بين مليشيا الحوثي والتنظيمات الإرهابية",
-      "link": "https://alsahwayemen.net/p-100408",
-      "summary": "استعرض علماء ودعاة يمنيون، في ندوة بالرياض، أوجه التشابه بين مليشيا الحوثي والتنظيمات الإرهابية في الفكر والممارسات، وسبل حماية الأجيال من التعبئة الطائفية. ونظّم الندوة، الجمعة، برنامج التواصل مع علماء اليمن، بإشراف وزارة الشؤون الإسلامية والدعوة والإرشاد، تحت عنوان «التطرف والإرهاب.. تعدد الشعارات",
-      "source": "الصحوة نت",
-      "published": "Sun, 19 Dec 2026 21:30:00 GMT",
       "category": "سياسة"
     },
     {
@@ -248,19 +168,19 @@
       "category": "سياسة"
     },
     {
-      "title": "5 أسئلة تشرح تفاصيل التصعيد الحالي في اليمن - الجزيرة نت",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQm05T1BlaVp2bi1qOXBGYnNfdWJPdTg1ZHFUOEpRZFZvRUpTR3lRaFlDeWFpTmdwWFJOVDVRUmxqTFd2MmN0ZDN4LXo0WHRfbVgwTURKZmxEdVRDTXV3OF9TcVEzbml0dldhVnR5N1BubDB4WlB5VnNYNVpvc0tiTjd4VmxFWm1XNlFreWhxcWs4Y2puTHlRSU1tY3ljQlVxaWJoS1djdTZuSTh6VEk4aEkyQWE1S2RCd2FybHZ5enJuU3llWmJOaFBYVmRLa1gtNDEydmVDNjlfTjVTa0NaVnBfeU96emk4amV3TXU0VDBWMk9EdnNKT1Y2S0dEOUpiWno2WHJpdlNEQzRDQkxrSGZBU1F1Vy1oZ3dnc3FQdEY2dUR3QXdYbmEtWU9nbFNfc2NKT3dSVXBpcng0TFZaUm9wOUN1b09KVm1BVmVvOXc?oc=5",
-      "summary": "5 أسئلة تشرح تفاصيل التصعيد الحالي في اليمن&nbsp;&nbsp;الجزيرة نت",
-      "source": "الجزيرة نت",
-      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "category": "سياسة"
-    },
-    {
       "title": "التصعيد في اليمن يدفع نحو 400 ألف شخص إلى النزوح وتحذيرات من تفاقم معاناة النساء - الجزيرة نت",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNMmZqLVBKZkJEeGtHVjJBN2V3M0drdEFwNGQ1SnEyaUs1VG9tX0dzUVdsUkN4Nmp5VG5wSWxOd1I5UFAyY0xFTFV1bUZPeE5LS0Z4Y3VRYmtkckFVa1c1aHotMTVwdkYzOUhoandGOTg5SXhjWWkwVVBlWVBqM0ZsaFJMRHNmY3BBUXFkVHZRY2RKVDIxMVlJcmJuNkhreV8zUkZvX1R5SUFFbWprVEd4S2N6dTNnNHZ0VUkwSmRtX1VoYXpRdkFhSU5vUHhkdWNhTHhJWjdrMVUtMzdseUlWdTh0cThicEJZdFV0Vkxtb0RFREtjS3o5d1ktYndFbWhGVDJWUTJocV96bmhFUGszNXB5Ym43SkFRTDdwcEcyRlR0aEo0VzZKUVc0TnBoLVhMUFAwT1NwYjdZSDlXLXdxbFdGQnNpQQ?oc=5",
       "summary": "التصعيد في اليمن يدفع نحو 400 ألف شخص إلى النزوح وتحذيرات من تفاقم معاناة النساء&nbsp;&nbsp;الجزيرة نت",
       "source": "الجزيرة نت",
       "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "category": "سياسة"
+    },
+    {
+      "title": "5 أسئلة تشرح تفاصيل التصعيد الحالي في اليمن - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQm05T1BlaVp2bi1qOXBGYnNfdWJPdTg1ZHFUOEpRZFZvRUpTR3lRaFlDeWFpTmdwWFJOVDVRUmxqTFd2MmN0ZDN4LXo0WHRfbVgwTURKZmxEdVRDTXV3OF9TcVEzbml0dldhVnR5N1BubDB4WlB5VnNYNVpvc0tiTjd4VmxFWm1XNlFreWhxcWs4Y2puTHlRSU1tY3ljQlVxaWJoS1djdTZuSTh6VEk4aEkyQWE1S2RCd2FybHZ5enJuU3llWmJOaFBYVmRLa1gtNDEydmVDNjlfTjVTa0NaVnBfeU96emk4amV3TXU0VDBWMk9EdnNKT1Y2S0dEOUpiWno2WHJpdlNEQzRDQkxrSGZBU1F1Vy1oZ3dnc3FQdEY2dUR3QXdYbmEtWU9nbFNfc2NKT3dSVXBpcng0TFZaUm9wOUN1b09KVm1BVmVvOXc?oc=5",
+      "summary": "5 أسئلة تشرح تفاصيل التصعيد الحالي في اليمن&nbsp;&nbsp;الجزيرة نت",
+      "source": "الجزيرة نت",
+      "published": "Mon, 07 Sep 2026 07:00:00 GMT",
       "category": "سياسة"
     },
     {
@@ -286,6 +206,14 @@
       "source": "الجزيرة نت",
       "published": "Sat, 24 Oct 2026 07:00:00 GMT",
       "category": "سياسة"
+    },
+    {
+      "title": "غارات على 6 محافظات يمنية والتحالف يدمر صاروخا ومسيرتين استهدفت السعودية - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNVl9fdzh3amRPS2VRTHFsUTkyN0F1TUdaUWoxeHlFLVBFNHl4azBBR0F1YUJyVnA5R3kySjJpZi10Y25hYk8xNDhQb2ZJTDBaS0FNbkswSnp2anBqSlc2WDl3TzdWWDJYOU51cjUwUTFIUGlDenJfNlZzSEN5WmJzR1ZlTDl0TkRtV01hV05uSVJYSUg0YkhXei1lX1gtZFBtWFdkVkdvN0dXZkp3b0RHWmFDbHhhQnJRS3I2cUpwUWRxWlFDX1hjVVZwV3hqMGFWZmdCYVlKNjh4T0x5R3h0Q0NpbG40MndYbFdwSFZYRDY5c3pvU3hXZHdMWWdXekZQVVMyOFMwZkhwNDloVFdZSktGMlFFSDJGeWV5YzdvYnY4cXpSZFlXbXdzcGlhd1UtMmN6d09pSXk3RUJPaWk0RXc5UUc2cGJIMVR5aW5BQk9wRWszNzBQZmx1SHFuUQ?oc=5",
+      "summary": "غارات على 6 محافظات يمنية والتحالف يدمر صاروخا ومسيرتين استهدفت السعودية&nbsp;&nbsp;الجزيرة نت",
+      "source": "الجزيرة نت",
+      "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "category": "عاجل"
     },
     {
       "title": "تسريبات عن القرار الأمريكي تجاه الحوثيين واتصال بين ترمب والعليمي - الجزيرة نت",
@@ -328,19 +256,11 @@
       "category": "سياسة"
     },
     {
-      "title": "الدعم العسكري لا يكفي.. هذا أهم ما نحتاجه للحسم مع الحوثيين - الجزيرة نت",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPMklNQVduTEdMWVRaQ05QOFZmeU4zbkdDbU1OdzhxNGloVkk5QUhDMzJWem1naTNzbnBGZ3pBQnRUR1NhQWRBMmRVR2RLZ1R3VDJVRmd5dzNvbjJBU3lEYVVnX0MyNXExdmJoV0ZLTlNnMDJSM1h0Rl9sUFhwdkF4YVVQMGdSVThPRzBsUTNNb3d5VUExc3pSaFp6R0xla1VaQTBJN1N5SDJKaVM0M3lBek83TWRVVllxMW53VU9VVUc1X2lpcHczYTBuU1RoX0tZNzU5Y21jbGNzQk1LajgyZnViYUZMeEV4NUxLbkxDZFFob2JNQmZ2R3FHVzFBMURCd3prek9TRG8tU0V6UlhtcmdBYVZ5VmVVN2VGNWpsZ0xXbDk0amlXRkdINGwyV1k?oc=5",
-      "summary": "الدعم العسكري لا يكفي.. هذا أهم ما نحتاجه للحسم مع الحوثيين&nbsp;&nbsp;الجزيرة نت",
-      "source": "الجزيرة نت",
-      "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "الجيش اليمني يعلن تحييد 384 حوثياً وتدمير وإعطاب 89 آلية قتالية - العربية",
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPWk5SR2R1RlJ6X19QUzMzYVk4RHVKSmxCQU1TWjFRVGxLREJucm54S3ZjdDRSVDgtbHE4c2pUYUJmdGd4TkE2eGI0VzU4SjhlbVhYeFZ3RzVYN0xfM2hXS1dUSjJvVG5sTUwyZ3lFSENiX1dCeDZ0N295UDNZdnZtUU15eGVGVDZqa0lhVmNRMnR6aUw5TFJVaUtrbXJzNGtVVUd1Q3RNVUZSYUtSNU1ZU2RzaFlCa0MtQW5mdHhueW9zQ2tuWDVwa3MzQjBUX0RyS2tkUXM2UWExMzdQSEJVakpkTEVCUmVaWlNkVHVDZlVPaXAyU3U0T215MGJDNVRmcGpHc2lSdDdLWEE3am9DeUlaQVZrcENhTk11MDdWSmFucHFSYXNMR0Y3cWg1SnVORFBtNTFNb1haRTJDZWpRYkh0X2o1SS1lVzhQSHZoTmJqb1pVRHJGNVNXdGxaNHlEWHJ2TTZ4NE90S25lRjlLWGh4bUZMaWxYYVhBY0J0V3h0SXl2aHJ4STBTOU1mRFFOWkU5cEN6UTZMSE9kQmozU0t0SXZkNXdZdW9sUlFFYWN3Q3ZKUWxlWUx6TWtlTkRvWUhUQmx1QjJSNDk3bW5Wd0NOTGNXX0tqRzhGY3p3ZjJINFBvOVp4THd3dXBrYzNWQy1ZdTBB0gH7A0FVX3lxTE5CaV9EVjFXbkRzTjQ4WmRzRnNJZFMza2xLSjIxdkFVOWQzTDJoNlM4Qk5kdVFqWFN3RURqcHlzSm4xWnZqZW5CMHQxWjAwSFdyZEx4dE9fM1JjU2NBeXBrbnhwb2hKYWtNczAzb2VZa3p5NlZTYWRuaGE0Tk9wcG9BclN1Zk9tek5xQ0JRTWFFMDdGLUI5S1BpRUlMWGFKc2l3UHd0TlBjaGdqRjZxbmE3SFlDM0pQODhuQzk4WkZGaEF4bFZXU0dMQXlsQjlQS0p6bHc3aExQRmx4VGpDWjZfQzRjb2dzNVRzczBMRVI1Sy1Xa3NEM256cXNoS3VLWkg0dWEzSC1fdzI4a0RuLThxWUJTQUVfVVQ5bkZfckd2TGFab2FpY0ZKdG1VMnJDdm9USl9ZQWVaOUY0UWJXd1hjYWRJbFJaZUdIMWJqWWRIS0cxNEtxa3R6c3FjN2c3dS0zMTRQdmppU0J4Y0NEZEhmYWxmV015V1EwcW85azBpZWhyT2ZEUGZBY2F2ODR0M1FhR1gtZDZYZzZqTER5b2RHd2NlV2lWajJmVHI2WkRFd1FXOGxkZjR2Vk96T0NxRGpObVJTb05OcjM5eEJVZ29tOFl3Z0RWTldKSERyd0NrRGR1Y3JXeUVuM2xocGg0bENyclV2ZjlCdHFZaw?oc=5",
-      "summary": "الجيش اليمني يعلن تحييد 384 حوثياً وتدمير وإعطاب 89 آلية قتالية&nbsp;&nbsp;العربية",
+      "title": "فجر اليمن.. القوات الحكومية توجه ضربات مركّزة ضد ميليشيا الحوثي بعدة جبهات - العربية",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPWE9uVkYxR0t3dTJXMU1IWS01cWEwNnBiU2dqaXN4MjdvdDBsNFRLemNSSmotVTc2MUdWRXRZeHdQeDdNb3YwdWZWMWtiX3hjSkxxQy1SaFZraGJMTkRNZllGWlJmX3N6Z0o5cVlyVlVmZ2NoNEszeDZnZ1pmbXRaMWJaTG03a3U4Rk8xdW9fWURYbFpfTjBsUUM4S01TMFlpbm1VZG5tYTMwcmREYmtPdEtqc1p5aUZrZ09BOVNMRWk0Q2Z0RmNTRXJ4SkMzeXdWcDRDZlc2MWZ4R2d0OEZXX3NSaXBjWWV3VVdqamlKaEtrZ1RNbV9fYzlzY2YyeU9rWFB5MHVJTVJENFhIZlRJcmNWWW51WndqSkNGbGViQTlxLXpTaWFLQlM4b1VycERvZDAzX0w5ajlqT2tJRmNRa0psQW1tYjhCUVRfeFJXaU1CcmJycVNORjA5bTQ3S0xlYUdSNnptQk5lYU8yTzVfMUVJcWVQTmRFWm80SWVHajNvV0x3LWhONENseExvbVBBWFRRZHB4Q2RzbUd1S1RROGlQN3hMdUwyOUdESndhbVpwLUJlcGtlejJzY0E5UHdRZEdadjFNTlduZjgxQnZ5c05ONzNMYmh4RVZuaHNDSnJDVWtUMDA5WmwweFFZSDVCV3VPRHlEZlIxbmdtVGFvTWplNEowakx5QU9JQlpXOTNPb3VEM1pMVEtuWDNCZFNYUzlfam80OGplbGYxbEtBd0wzWkdHZmVBdGpKaHRtMlFQYmt5ZHB6ZjB5Vmg5QnBKUUxrM0MxVERGQQ?oc=5",
+      "summary": "فجر اليمن.. القوات الحكومية توجه ضربات مركّزة ضد ميليشيا الحوثي بعدة جبهات&nbsp;&nbsp;العربية",
       "source": "العربية",
-      "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "published": "Sun, 20 Dec 2026 03:25:00 GMT",
       "category": "سياسة"
     },
     {
@@ -373,14 +293,6 @@
       "summary": "السيسي: الجهد العسكري المصري للدفاع عن السعودية ولا يستهدف اليمن&nbsp;&nbsp;العربية",
       "source": "العربية",
       "published": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "اليمن يطالب إيران بوقف تسليح الحوثيين وسحب خبرائها - العربية",
-      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNMFpWQWdYWjM5blFkaFpVSnotNW5jY0E3a3haYVNxeHY2eU43Y0hDZDhVWDViSGwxVE4tOFRVX3l2STh3VERsaVFIMTNQcHpEUm9oWGROMnRrZk42MDVjXzFlc0JZSkZKdW5zRmhCeS1nZFRKTUNSbjFXY29qQnFEVWhlQ3BDd2s0V0xSY0ZsVmd2WHZjQkNaeUhzTnNmbXloa1h6ZTBuNFlxYUk4OGhmRnVpdGtEN1JTNlZYMG9aZGxvYl9SbmVYYWVvY1ozNUlmV0ZNeFFxREFUYkxDZjZIaERlVmpGSWQtZTdKc19aMjdtNXVGaW1HQlhoTENfSXBYYWpzNXFqQmotUUlDQUlxb3h1eHcxdzBkZm53TldWa09QNzlTSllqYlRoaWRTTm9KNjNpUEJiQmRIaEdHNHFjQUlPTk1ZblJ0VFp2eVVEdUdpQnRNcVMzaVhXMDNRQzUyNkh3clJEcm9Pb0pXYTZaR3Z2blRWYXBPSHhZS3RDVk5SMXVIaHRWRjU4aTlKUTJPMTd2SVVuMl84QXZaRkxnWVBNeGFIZHlDbmY2V2xUSjBjRzlQakJ6bnRzNGIwVUcwbTNITG9BaW91bDDSAdADQVVfeXFMTW92MDd2d2F2Vnk1WDdSTFlGb1VsUDkzNUFudVlPWTl4LTF2QlNrc25wMWMxbUNsVGpoT2ZIT3VueFNLVWMwMUxPR1A5aDloSVYyVUVxNjV0YktsZlJqSUJCZlhRV3g3TWFZMHNTcG1jd1RoSnFnNkpOVVhXZ2hsU2FHNkVtYlFUMnZSTThPSXRKRHNYa1lCM1A4a29GVU1Db0JrZVQ4NEUtNGxJYWE0OVhGQjkwdkZ6YWdTSlBZZUpKcEJwQTM1cHZXeGRVdm81UldnQU8yaGxTYUtNbWNNeDZBTkFlQkd5LWlRTGYtRmkwMFpKMHBPbDJLODEwV3RieDNzaXhNaDNtSDI5WUZVeVRMeE5BZGxaRDMyVmpxWDhhYWRRX3NnZUNnUTllOE1sUHVCYm92R21yLWFUUV9oZE9lX3JaSk1LZEV5blJ3MW43bWpVUzg1SmNFTjlDVDRKYmFsUFBBMzNIclZMTUJJaHNFWkk3Mld0RnhzY0d6ZndkNGVWb3pwNEtMWC1VNlNSNjJrSnZFRGdiazFyeUFhc0RQUTlQVlY3c1RCeWlOa2JqLWI2MW1YVkhuZjZzc2J6M3hydFJ6ZlZfd2hSN0JuT3o?oc=5",
-      "summary": "اليمن يطالب إيران بوقف تسليح الحوثيين وسحب خبرائها&nbsp;&nbsp;العربية",
-      "source": "العربية",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
       "category": "سياسة"
     },
     {
@@ -464,6 +376,14 @@
       "category": "سياسة"
     },
     {
+      "title": "التحالف يدحض مزاعم الحوثي بشأن تهديد السعودية للتجمعات القبلية والمدنية في اليمن - العربية",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPdjVQOHR5RXdJMzJ5ZVBacmxQZ3lYMjhmNll5RUlvdHBLRzJxbERubE4wSHl1eEphRm0zR0M5TWJJd2tMTm56SEU4TlFEWG1RTFBtRFkyeEIzWllTODhlTVdyTmNydXBwejAzeldVMTJBSlRncWhySVUtaGIxbFM0T0dCRUZNNHNvNmRzZWRwazd6V3Azb0Y4MklwTXlnTklSVnRDMzEyaDZuXzZURDlhX2owSi1ISUxDU2RmUnItOEdFYWtpZHZITFl4NzdYcTJ2SDQ1Z3RuXzJnZk9PaVJIVm9uUU9Fd1NaZVZQNEhaSzBuOVVWak84ZVFyUTlBbGlrOE4tQ2UyZzhfNHlOSlR1OFRLdVFrZHU4Y09kbGI2bHB2RHNwYjJyOENvVDZrWWs2STVQc0lZcU5YcHBYc1lzRUxndFpPZk8xdWlCYnROYXFPRHNPMExxOXc2bV9DblBLYjBjaWdza3hMQW1Fd1RlVFBSU09ESjRVM2puNWw1ZU9aSkphTVAtTGxBcXQ1T2ZobDJ2WXRVRnlnbER3RWVIRHVrSVVTLUF2UFdXXzJjbFhtbjVKMk5DX1pPTDBmOXpNalJHbVVQWHEzcHJXNWRHal8xQWZYZTNPTWhLQ0dMS2FnY1pxT1pGZGZlOTBkM3NmRHlvNVFhSTM4d0Y5WlVIdUJ4TFFiZGVhMzVIQnBDampmYm10V24tTjRoaDBBNnhjOHkyMEF2djROQ0hjUE04eDFxN1BoQ1VFcjRBOTZlQ2ZnM3A5S3hjN2M1S3Btc21EYmU2R1JfN05FUdIB3wRBVV95cUxQaG13MjhDejJER1o4aE9XRnRWeHNpcWUxX0l3T0g5dll6YUhCTi1wdk9CLTB1LVQtMDZock5aMjJCTVVLdEhfdkJranlSYy1PVEdYYTJxUzdzMzdyekNCSzRYOHNTaC1OX0FnTVpjd3FXQkFnZTBTVS1uZkliVHFJaFZkTmxIWXZSNUhEMkhHbjZKZlZVNG41VWpqd3FYM08zZGJYd1I3ZzhzakdvLW9VT0JqT1c0Q3VBSm5EeW5vR2FZRWFxOXI5UjJfTF9fNVhSbTR3Z0pydml6S3ZMT2tVbmJpd2w4bWs1T1N0ZzAxRmY0S29JMmpQeGtjQ2hIRy0zYWtsbUk5RWY3bzI4NlFPM1Jha1EyYjkyQUV5SFlJQUh6VWFKOURLcHZ0T3dSQmk3T1BKOGViemY0Wml1QVBMMzFoczVGZ0U2c3FmZWNoemVfeGZfcjZEWVdmM1VYd2JjaS1rSVFld1ppazh6aFRNYmotVEwwZ2xTYzNRanF1bkJDSWkzS1I2NkpJN0pfeTB2d0wtUWt2X2tyNkxXNkRZOVA3Rmhwa0NQVHQyWlloZjVLYzRaVGRhRU5PVnoyRkJaVjd2YUR2R2NydVU1blBlSl9BaHBUb3lGZDk3aldCUXdMWnNZV0tEQWZocmFHWUJGZ0RLa1VISmRWQlZHVFBzeDdCTXB4Ty0zM3NKT2xLYWNwcDdZYXlBNEI0b3B6U04xZ0VhUHFtUHBWQl9RbGFHaW9hdU1ZQWRPckZOVUxFZUt5UDE3REozV2pTdk8zRTJ2WWwxYVJUNWZFYjR2UjMw?oc=5",
+      "summary": "التحالف يدحض مزاعم الحوثي بشأن تهديد السعودية للتجمعات القبلية والمدنية في اليمن&nbsp;&nbsp;العربية",
+      "source": "العربية",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "category": "سياسة"
+    },
+    {
       "title": "فجر اليمن.. تصاعد المواجهات في تعز ومأرب وتحذير من التحالف - العربية",
       "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQazhzdmNmaGxkaGw0bEluMmlSS3ZYWFdrTWJpUmYxdDhrdDNmR1ZTUVgxTDBKRzJzbTU0OWdpS0xlWEhQaTFJRlNRbHJITkxUS1dvOF96ekNTaS16eDd4QTR5NFBLM2dqdXhQTk82QW9sQ00xSGQxNGdLUm53YjhsVmlXMG1VZkNEVWpWYU1QakFsZnprdXdFVjFLam9nYVhLVmFOdFE1N2hfaDhsT0d3eGdjMUJYYVF1WjBCZzRhNkUwNURUQ29yV3V5cDFDdExZMkRydFdkTmozbTRKaXpXaWdxUngwR0t0Vl8xSVhyNXV2NUJXbzlzQ2gwMTJreDVFNVJnU21PWkN0Szg3cl8zVUdjTTdlNHYzejRVS0NnREplcDVUSlVxV0I4T25mYWl3YXh2NldLSk5BRUxtMEpRSGlmSkM5MUM1ZnFZWnh6NTBjN1BqcWc5SUtOVUREejk0QmN0THVnNWFGSUdLd20zR0twdl9TWE42bno3Y2xWV2VwWm1MTXRjZ3J0MTlfeUhsejRwQlpRT0FuNjJXWnQwRVR1cHpjeUdVWlp3TnhybjhlVEl4SW5uVzFvVUIyc01STXQ3d1lLNDFCOGgweVI2QWVwWFZtNEkxVGpTUDJEbFJPNmRvUXFzb3VWQnNud9IB8wNBVV95cUxOcklGamh2UVlPVlVQU2llY0FCa3R4bjNpSFhtcHd3Z3lYOHppWE5CMHlTR1dETjAzeDZuaUJiRW02cWdPSEdHbUhKbjBVVGVqVWkxRV9yWTVHS1lIeS1xMHRkWk53QWMzclpYRHpwLVl4TGpWUGpvaEM0elVHbUhJcm0wSEpJbmkyT3ZleTloTldZZGtIUHA2RDdVd3NMZEpJZVFRTjlMRHpMeDBMUThzNFk3N0VsdW03aUpWN2poSFhEbXVQZWtBc2gtQmFsbzdKdmFFdk9YSmFFMElwUE5vOGdKYVRQMVZMUVpSa1JuLUg2dGZGM3JXS3dqU3Fsbk42Q2pUSHFvUThQSzNZMktBUzVvMjZIVUtLUFBHWEluNDhxQ1YxNnhxOTZ1dmRZTE9RS1c2a09yZ25yb2dSTjZETDQ3dEdEV2Znc0pqTUZZU1pHdDhiYzNSMVpHSEJsc285T0Fha1RWYXQxSzBlWVkzTXVoa21YNGc3eXFYaDhkYzhIMk5jMUU5TDRNMlhpNnRmRmR6ZlhrMU51MzI4dzRQZzJzTlRwRXV6dTNkRG00N1NHSGZ4NEVtemtBWjBfSmZzejVnZ2lCQ0JjSkRPcUlxR1FvSzI3dDZTLTFlTDNkcUtNLXdNZ2xrZjZsZXRZTEFzRVBr?oc=5",
       "summary": "فجر اليمن.. تصاعد المواجهات في تعز ومأرب وتحذير من التحالف&nbsp;&nbsp;العربية",
@@ -480,43 +400,35 @@
       "category": "سياسة"
     },
     {
-      "title": "السعودية تدشن حزمة مشاريع إنسانية وإغاثية جديدة في اليمن - العربية",
-      "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxOMk1JTWVkWlZGY1EyenMzWDRKUTJBQ0VvcGM4akVQSi1TUHB0anhjUDRBMmNrbi1jMmxQWHZLdFNiY2JnZzU2RUVYQmJjQ2h3QTJ3cUtJT19TVG04ZGl5YnZwQWZZXzdONmlVUjEwUmhNVjlvaVJzVHJVTWoxcEU3TUFLX3EwOGJuTUlBTlQwY1NoUi1ZeGp0MktISUJ6anJ3c0ZSMGluX3NPLXJpOXVvcDRYX0ZybGFnZ3NLd1NVcV9uOThRd1pKN1lBSXZFTG5lRDBta0plMzEtemFraEJqbXZZMDEtM2lqNWhWZVhGSjNIS2swb19NWG0tcWdjcm05X095ZHN6aWoyZmsyZG96OS10OERjbzh1OHNfYXZsWU1SLVdxTThaWDh6dVJfMUU2NmJCNHExWTM0Q0ZDNGdSMWlQMlNQQnl2dnhXVmlwbkVqQUZMckIwa3JBMV9Td3puNGFOclBYRFBRdmhseGxhSW12TUIyMTJEeS1LSmk2RVNNUmFBNVU4Vkh1MDhVSXBUN1RvbTRBYWdROWs0OVFnMEJnUTFMZ3VvRkpNMWJRYnoyMkVFYTIxMVhaUG5zZjBfd0IwcGpyd1l3bjAybDUxUjdveW5xYU85S2xjc0VzanlsTVAwLVg3eHpwUVQzMU1KU01iTHNjYzZTN0c2MWNGZDFMYXJSc2I0Ui1KbjNRMnVtcHNjcUtmbTNMVlRsUXFGcElKUVBEQjJLTkV5NWV3dnV30gG3BEFVX3lxTE9QLXVZbU5zZ2YyZ3BSeTl3MHA5TERJWjVRTVhsbE80bnNVelVxOVlmVzM5LTVkelhfanIxYUpaaXhtTVNVajM5bkI5TVJodWh3eGlnU2Z0aDBiblNmczdLeFdvVDBPbFNfa3JpQlZ5Vl9zU1ZBUzdjdGNjVkV5LVZTejNseWV4b2JxOGxpcThRTEtxZlR2d095YmtqZE5EV0d6b1pQeHptM3paY2RzUzVSMC0wMFJzWkJrcUFGZ3NtNXktLThpc0Y3QlFDOGhYLUhkazYtVlA0M0puTi01X2trZnE0N1gyNHZnZnZJc2hnS1hEWnZtZWhZZDF0RS04Q0tNM09NN3gwRnBiSEJ4eXZjOTZpeEY4MlFZR0hkQUxqUU5BOUFiYVFUcFF2MEZBM1NkY0Fnd1BjdU5ydzhSVHBvZDl0MF8tUEk0SENPcEtrRUEtWU1SRUtoS2FUT2FZX0d4VFFNZ0kwOTZXdVJnM0l4eDFPcEFRNUROS25YYWFHY1JSMC1SbmJWemxsTUJXWDFJYUM3UE4tQ2x4TURpU3ZSWHhHQXAwOGZHZE1ZNGpHQnZqRGdTS0RlMmlPLU5WUXBKS0pLTjN2VnBWSlRFQ2NEa0llMzNXamlYTHVIV3doT1hzZHJkR1VKZVpHcUhNU2hlcElDZnVuSG12MzZYWS1tOFF4azlrQjctUC1MT0J6bGt4QmlzSHNBeFhoNkdQNnV5N2ZPYi1OblFmN0V1V1I0c0V0bXg5WQ?oc=5",
-      "summary": "السعودية تدشن حزمة مشاريع إنسانية وإغاثية جديدة في اليمن&nbsp;&nbsp;العربية",
+      "title": "اليمن يحذر من انهيار الخدمات الطبية في تعز مع تصاعد هجمات الحوثي - العربية",
+      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxQT3dRbDI1WENORWRUN25DRmhUb0lDWENnSW5teVV2dXNMdTNQdGxTVkdDeEVYVEl4dlBMeFJMdFJKd3dLN2IyOEZsT3NQTzQ5cFdjN2NtbFhlLVF2Wm1BTUdmM1VVVThkZmdRNmF6N3NmS3BnaWVtSE1udU1FekVJYkZOTE5RUUpSVVlqMXlNNEZuc3hFa2YxRkVEa1JyaU1GSGhScE1MQ2lERVBuOGcwbGZjS3I0MFZjLWJvcFc4UTMtd3RmZGtzeHNpenNDaU5hano1Rk00a2J5TzVicW5uT1N0SVg5d1lvOVQwSUJNS251UkJ1YjVFZVlPTGJkTFVfQndVVjlFeEQycWFBMEhSYWtNYmV3UnNSRnNDT3gtN2UxZW9RaGgzTUwyakZJRENELTBkbk53ajFSNW03SGlYTmRFUWpNMDJscGxTdnlTN2RCbHUzZmhsaEp5UXMyZjg3XzE2T212TWJfWjdVNXVZVS13bUxMbFNvMWwtdjdZelBEc3lBSzM2Wl9YNTJadTFuTEl4VXpUMVBpMHprSkhITXZ3UmxQSVBGaUpGMWNRUHdpdjFXalZqT2xLeWw1cmdZMWY3ZmlYRWpZckh2N0ctSFpLQXp2UzR1RU02cWRxeGVEWjRiWXRrV2RiTVhNS3BHSWJDSXlqcnBzV0Q1MnhMZEkxQ2RPWm9yaDU4SktPakY0czRydXFnTWZxQXZwZ2Ji0gGmBEFVX3lxTE9PZmluYzd4ZU9EcWZPajBjRnhIYy1XMXZaQ2V6dmhuVW05MFo1ZHpRWlFVaFlXbEwySTIzR0p2ODBEdldKOG5PRW4teFJfSkZiemxKMkJQZHZsMFhDa1hTMDBHc2dMYUx3U2RDZ2JCYUtVUUF3R0t5REp1SHFNTFZ6WmZ6TzhVcG8wR1J1aVRXRGxzMDVienlNWExwSG1mYnlydG1td3o5TXhBbHFoaFZBTHhEdlpUc3BZSGQtQWFZX2Nab1VsZW51YmswLVRBRGFzNXFnelFMSFQzbnVuVmd5ODZTMDBFaHlKRUdMMzJHWVBzMlZob2ZWSnJXLWdzR2ZiM0JoWHJtU3JCMGloY3hoNEpJQmxNakV4Z2huWjZiSjZyUkxlTFVwN3dTV2hzN2ZVb1J1bHNiS0VSM2dBREtmMlM0VEJiUkt4Tzd6R29vX3lQdDQ3cmRYT19pcUJqQlJuQV91U2JhLWtDUVlINzhjYjR5bVJ2a1RzelRIZDdoRVJYSWVMdmFXZjZNTjc4a1NDY2U5X3NKdVZTRkIxTkl6M0JZZnhtVjZCT091OGo4R2RlR0FnMUstRnV6TGY3WG5qcTNBUnlOWVB5VlV0bmhKempEanRVSmdTODMwQlFrOHk1ZW1hUFg1SWs4MkJLS00tUWd4bmJPVWdxa2dERmZPeWJqNXBEblRpV1Jrdndkb0ZkZG9tYVJ4MDJKY3pVLWVQLUw2RUE?oc=5",
+      "summary": "اليمن يحذر من انهيار الخدمات الطبية في تعز مع تصاعد هجمات الحوثي&nbsp;&nbsp;العربية",
       "source": "العربية",
-      "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
       "category": "سياسة"
     },
     {
-      "title": "طارق صالح يوجه القوات اليمنية في الساحل الغربي بإعادة ترتيب صفوفها - العربية",
-      "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPb1FJak1IYjVkY1F5a0tHY291ZjZsMmVoN3kyeUl4Qno1WXZ6M2lMOGUxNmRDYXNETnp3X0tzYV9BOHJMZDVUakYzZDQwc0MxaGRQRUdJYkJrMjgwZHFYTDk5Vm9iYmRZSXE1UTBYbDJ1QndXZmt6VjlKM0pwVVdQekZtQkh2OVBJNXI5VVZmUDM4WVpuME56SG5FdklXdFZ5Xzk3RmZfcHl5QmdCQm5CSGtHZllyZzdhRHpTdGVGNm80TjVORVBCbjdLSVNtMkEzOGZ5X29HYnZLSnVXNk9QZmpncVZFakpMN3FOYVU3cjJwWHdXODhQdnI1UGU3TlBMRHJkc1pQZXl6NnFHRUNvVUd2SVdUUU9TUkpBcWhQWkVNS3V6c2M4RjF0RE9XU1JENnp5TFJkQXQxZW1jOVlxN1NGaE5mX0dLbGhYdDdENE0tVVZqQkpOU3hOMHJSSjdkTkhpbW1SUy1QMXJQSV9nZE5KQUxzaGlLdWpkQXpoWnBmNXdLN1doWmxpRXhfNWJ6dm02RmFMTzh1UldwS1dBUjNLRmtncVh2eW5zR2xsYzYtVTZIZndVQk4tQVNqLXZGdGdDcW5fX3AwYk0xWVlJMFRCdlZMcDNuOVVXaEx3WHRPZ2JRVVFMcXdXTmlYRE4zYkNHNnRHcTdMSU5pckHSAYMEQVVfeXFMTWFLQkY4dGM4WHdhYlpVd1E5M1lPcmxYZU1Ob0hQNjdpZjBCeTFVVjVQd0x5Z3pwajA0amRndmJxbzhza25aZm5iM1ZRT2tKXzBWZGJMbXNtamNYeER6ZUR6X0x1dkpWTGNwcWJPVjFfc29UbEhBdHhRWEI5YndfNkhGWEg3MkphVk9meVR6X1UxNlBBdTBUQWhCeTNhNGR5OWExRjFja0pORkV6c0s1SWhMdThlQi0tWlBMalRMU0FXZGVhUWFmWTdTYndyMkQ4V2pNYmg4SHFpbkFwSnJlS2gtc1NXZGxTTlRiZi1VbFF5V1poY2p0Rzc0bGdrUy10T1dIemQ3a095dWlReHF4MTRZQXJMbEVNamZDV3gzS05TckZLSnFveEc0clNybjlwTHAxM2ZQQ1NjeUNvVGM5TlhkTFRxRWNvVC14WFJvQi1DSkp1SE9pdlBPQnZia0Z0UzBvM2RYVGRnT2I0NGNFYW1EM3hmdi1SRHhYU3R3R292ZGI1VEx4blo4ZGc0YzZfZTdVSllBNzB4eHhyeTdza0tJRXl5LThqSDBZQ3h0dGhETWpmaG9jc1hQTi1xMWlzYTlIeTE5NnpLUm5OeXp4cDIwN2Y3c0plNTI3aDdqUHhfVUFvUHpnOHBlYUpreUxUMkJ0VE5GRkFHeXJZdDZVNXd3SUU?oc=5",
-      "summary": "طارق صالح يوجه القوات اليمنية في الساحل الغربي بإعادة ترتيب صفوفها&nbsp;&nbsp;العربية",
+      "title": "طيران الجيش اليمني يجدد استهداف تحصينات وعناصر الحوثي بمأرب - العربية",
+      "link": "https://news.google.com/rss/articles/CBMijARBVV95cUxQQjhPeDQzS3pQYkE5SlcxdFhCaWwtX0VGYjgxZUpXNVhxREFzeEJmTU02ekJHQVRtLXJxMDFVSXJMSFkyaThSZzNBbXU2dEwtZTV4Q2QzZ3hSU1FubnFGNXdKTmhyRDlyNUFldE14QThQdEVhdHMxaENnZkdwVG13LVpfYnBaaXFncERWYkk0aGhDNjA4LWFjN1JlWTZWXzc4ZkQ5Y29IYk1Za1BIeVB3cUpuY01iMmFLYnJodDJicGgxOGFKTUJ0bVQ5ek5Db0xCenBXd3F0R0E4ZWMzaVFMTGNDOW5NYzZRZmpGTTlnSjRwcno0cktOaEJLRVRmakJrdUdOQW9oOFRuSHJOSHBOemJfbkplMHZmcm9DMDFqZkpGXzdYa2pQRmxHNzdHRFMyU0tBaDlzQ0l2TGpHQ1Z6aGdGandMSzAtZHpDZlU0UHFibmpDeFZsZHhfV19jV1ZMamp1RVQzOE91SVhMcXZRVUVsQVMtUGVQWTR5MDN5QnBPT0R1bFhUTHVCaXBmaE16NUJEUHQzZlFaTXRNOHEyeGNsMncxS1Nsa3ZqMFpEWEktczI2Q3ptTThicTBKTm9XM21qLWtMT0NHNUZJd3pST2lLbkx6MWotcnNQaXZzS2RWMnhJVVRvSEJIcmV1T01CMWhWck83bFBWa2xBdE5HRk9FMHhyZmMtR3RlWdIBkgRBVV95cUxQTU9fR09DT3RoLS1DQWlQRVYzam02VGRNNEdNR0pzY0xVQlJQWXhVRDBZYmNDdXgxY09CQXJfMzJNWDB4Y1VEaEdtSElOdnVsdmlOU2Q0R0JtUEhEaEpGNEJic2hIdGdDZU1YandVd3ZZZlBVUHp5cXhXdm1TbjVxZjZ3VzZfdHd6d0QxSjZBZTJqdlBmSWhicWo2aFRQcXVnV2gzbEZVNlJvRmlDSmNWak1TT1VINzJ1dWxFSDNoSDRtYzhkZEFxZ18ybVRFY0VHWG1aUkJaX3lGcTlZSWN0dkE1bnFUS3czekFfeF81SFRQRHlpVXJXVW9yVng3NFhmeGRBZjUwTWM5RGZQaWJDd0lfb0VmR0Q1ZGFLUFBUUlNrSERMNnFpYkNWQzBfVHlFRFVTdEx3bjU3SnRDVVRhRG1YNkJLM2M4YWNxMlp5eVVYMUtObnBOdHZITTlMd1ZpTzUwNkNiSjY0Tm4tZUlpRmJGV3BsOHNrWUpjTnZJS0JHRjhvcV9sSjdVNGllVzE1Z1B5b0VWeTVZcjdFeWswcUdpNmN0SkVPMHA1VUQ2SG5WRVNFUmstZU5maVBENGFJOG10WVJuaGNScDVFQVNsVWVHeEItX0lRaW5qTmtOLUFTTVgwV3ZfUUs5THV3OXpEZmxCZlNNOTZHWVhsX3ZoSVF5Y0pBcmo4eUNfWWltYVNvUQ?oc=5",
+      "summary": "طيران الجيش اليمني يجدد استهداف تحصينات وعناصر الحوثي بمأرب&nbsp;&nbsp;العربية",
       "source": "العربية",
-      "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "published": "Sun, 06 Sep 2026 07:00:00 GMT",
       "category": "سياسة"
     },
     {
-      "title": "عملية \"فجر اليمن\" متواصلة.. القوات الحكومية توجه ضربات مركزة للحوثيين - اليوم السابع",
-      "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOUks0T0JrZmdKYW9BZVhUbHp1YW5TMy05SGNFWUxQZ0FkVnI2aFdvSHBFaTdvQkJiWFdqVlNqeWRGUEg3c1pUY2syS0JkX0NyYnBsQUp3dzJxYlNMTzdDaW4za2Z2dU9sSmQwalJnbHU4bTVWUGxmQ2stUERjOUc2MmdXazVKM2lJa2U5dHFnaGp1MXZhY1dxZHJPMGhuUXh2X0lUZlB6cmMzOWRwM19wM2RRcTNuazQ2YTRrS0RCTW5YaDd6aldOQmxvcUVQOUtueFVMR3EtREo0Y0FwQTZXNW5KZjNkU3ZYOVVrUlY1UGtsaVdwVjdNTEtEQWZyVFB0djJhU1pvZjVRXy1xb2F3QmVTTFh2NXFncHItNmE0MWtTRVNHdUtUTTZ2VUN3b25IRVRKaWdOVTJvWkNrYzZxNnN5SVV2bk1rVmNnUG1JZ19ndERneWx1MDNaWkNzRmdsM1dlcDhlclhfTnFUUWc3YVY2VThoNFFHWW0tYk9KcWNKUXVsYzd2emFaRVd6bThxN0dlZVJyYnQ2aGk1VWFHQzZnNW0wakxFcW5zUzhOOWN4Z21ScW5iUWcxRElWVHpaRGRqa19EOHREOEVnQnAtcU5TQlBmVjhyYzRVY3hTMFBxT3h3WnZIMnFueVh2a1F3Q2NTbDZZeHBISUdpUTFqSkVBNXBVbXdDU2RnQjFld0wwSWdBaldOMTROdmxHREJqQzVBVkZ1MNIBogRBVV95cUxNZXBLOTBUZk16M0w3QXIydWZGcGpjSFNPc3VIOVFoZnB2SmRqOUR1RnJHRlYxVUdJZC1mSG1HdF82Q3FnRXZtN2NqMkt6aEtFZlFZSlZpVXN5MFJXSHZuaVFWaWRxSkdMd21UejdETnJpWlZ2c2RHcWRCV1BJeHQ0SjkyMnZhTWg4Mk84andXOUdXOHJ5WVFvaFVYTG5GTThZazE1Z2JPOGE4NERLUzRmbUlhOTJ0bHRmWFdEVC1ybnNySjFJQXEtNGFzYmF1LVJJVWhZR3pybWtPRjFrUjFfcU1TV3o5TThwMDY4TXE3TGI1OXVvdzU5WnhOdFpoaVVNWjNmQmMyT2FRSE5CaXczTVlpY3hJQk96WUc5NG43ZXQybzFvX2dhLS1LYnJnLW1OakxiWVQwYVptekpYZVhRX0luVjNoX1VlMW91VUpqdDdKb0l3UlBQZXVZQ2dybG9sRnRTckJvWnd5ZG1OdkpVTnhmSC1NaTE3RDZQWDFaRTIzSHBOaG8wbHRDVk5WYU5uS3FnN3dOVHBRYk93cUYwMUFkN25XOFVBcVR5WUI1emFydG1lYjg0YWlRYWlXYVZIS0NLRjJVM3lfaG9KTHYzWEtLczVob001cFgtcE14XzNibkFfUXVsdmwzU1BBdS0tU0ZlMkZtazlDa0VQOTJDaVdoci11ZDNTanB6aWQ4VTRNWlQzRXBRaWw5QXo2Qk0tNHc?oc=5",
-      "summary": "عملية \"فجر اليمن\" متواصلة.. القوات الحكومية توجه ضربات مركزة للحوثيين&nbsp;&nbsp;اليوم السابع",
+      "title": "\"فجر اليمن\" مستمرة.. والجيش ينفي قصف المدنيين ويتهم الحوثي بالتضليل - العربية",
+      "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOQWVqM3FRQmo5RTd3SXRVNF90bFVEcFpHUmdzTFV3WTBrRkg4T2w1ckMwdjJON21wQnBqQWtoWWNjV0xmdGd5QWFaamlrQnM0YnRERkJCbEJjN0FheEp3Z0V3Y0xHVUNFdmZKejg3bjhPNGpKM2xrb0daUTFiSFVaQ0tuWlJFTl9YOEJXX1pMTm50Ullhbm1MNXBGMk5DSkFMaHVGREhyZUkxbkVUX09qUzVKY0RBVTFqVGxldDZ6ZGFfM0VSdGI0ZW4yN0QzUHlrX3BpSVpnS3k4ODY1NDhseFF3bFViVFRPZVRuc2xxeEY3WUhfQXBqY2hTT3VzV25jQ09JdUk5Ym03eHZXam55cFYyWUlnV2dMRWpMUDVQMzFScU9DQlJwOXRlMHdVdjNkNXVxM2FZTHJpelNhbTFvbHIwMUpxVjN6aU1wazdRUWJFNEh3eVU3NGVCaVJNeG94OWRDVDVKTDY4cXhQX3ZnTkJBa08wbUdmQXBlU3ptTzFhNVJXTTRQejhJZ2FyYmpDQS1VcEs2VE5SdlhYNGt2NFlHSmVjTUNjRzBtODFpcXlQWWRHOEdIQTUxa1Z4TVZaaFZUbXliT0ZldUI4aTNRdW15SHdwOXJJM19JSHAtSjVfaWFCS2plejVhX05POUc5dHl1c0pHUnUxa21MUTZKLUJMemtOWFJoUWJveDNqUFBZQkg2c3l5NHAyMXJCS1JjMTVWeF9R0gGrBEFVX3lxTE1KUEZyWnRQZGVneVB6NGszeWZjVXRJd0FNbEc1aGhnY25aWDczanZLcjNTU0ZueGNfV1QtaXBSSlgzeS1MWWoyb3FiZHFxcER4enl0cHJjQ3FCSHdhZ3pPLUdCYnM3dzV1Q2Z4VDNiYlBTbVFCM05MeXRTc0FXUHM1TFRpdDNVOEtFS0VfZDkycnloMkJpMVpXY0FxWDg1NXJnZTEzbmJnaEN6UWpHZFRfZkdtQ0J5eUpSaDB5akdUalg1cEc4dHNUUEcySEs4Y21qX3lwOTNQNE1RQXlyMlg3Nm9xWURORlI5STBQNmJIT01QdGF2VVZvX3F6U3hUQU5TUU5VT1JMNHJRLUZ0VFI0RjNNcmtyOE15dE1OQUljU1JBdkk3TFZNMlRzX0NMRHkyMWtzdTBxR3JTUUhzQTNLa0k1ZUFzNmc3ZzNEQVlIQ3JySGpEdGhKYUp4OC00c09iamtuRHNkc0dCM2tkcUNUYjFjVEVLTHJMQ2dnbmZQdExOLWVaSUs0TjdqMXV0ZnYyZG9sV25vaUd2dkpGRVk2TGJtSEhQSXlqRnA5ZzE5Mlh2emhvNU9odG1WMC1OU0pvaFBzaktpTVVvWUZPcmhGMTdqYnE0c1djZ0lRTTdYYzhhWnF1Z2JPMEdraGx0ZU95MDRDSjd5UFdDZmRmdm13TWU1ZDlYOWJQR01pcWhBWlNTaUQ2U0l4MVhBbmhuS1NRSXpuQUJSQmZ1Yw?oc=5",
+      "summary": "\"فجر اليمن\" مستمرة.. والجيش ينفي قصف المدنيين ويتهم الحوثي بالتضليل&nbsp;&nbsp;العربيةاليمن.. تصعيد عسكري في تعز والقوات الحكومية تعلن تنفيذ مئات العمليات ضد الحوثيين&nbsp;&nbsp;الجزيرة نتالقوات الحكومية تواصل عملية فجر اليمن ضد الحوثيين&nbsp;&nbsp;البوابة نيوز",
       "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 18:43:00 GMT",
-      "category": "سياسة"
+      "published": "Sun, 20 Dec 2026 22:08:00 GMT",
+      "category": "عاجل"
     },
     {
-      "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - https://www.sabanew.net/",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRLWlfMlhuaFh6M0sySkFoZ21fdVlGV0gxS0xTZXhiV2RFb2xYejZ3UmhlMUxBVk1hck5kc1ZGZ3REWXZ6TzBYUkc4S05SM0lh?oc=5",
-      "summary": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية&nbsp;&nbsp;https://www.sabanew.net/",
+      "title": "تحالف دعم الشرعية في اليمن: تعرض شركة خزين للغاز في جدة لاعتداء بطائرة مسيرة حوثية - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSUTJFcXlDYmVxaHlfQXdnZWx0SXRVRnBpN1JzYXRtTGJ1c1AySEZLNjc2dEtiRkc0ZHZ5VUNSMFE2MWlfZU9wbUZJX2x6ZFJ6NUtNMFBn?oc=5",
+      "summary": "تحالف دعم الشرعية في اليمن: تعرض شركة خزين للغاز في جدة لاعتداء بطائرة مسيرة حوثية&nbsp;&nbsp;بوابة الأهرام",
       "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 16:39:41 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "خلال اسبوع فقط..الحوثيون ارتكبوا 1093 جريمة في تعز بحق المدنيين - العربية",
-      "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNOU8xamNfNkc2MVhkX3VXSncxRjhhWmdfcG04NDZqc0duMnl2aW56aXI5R3VQQVhoTDZkZS1vV0ZVbTVVcUFhWnhiUTNiVVhpWVFPS2lCanRWS0EzQWdDYlVaT2JUajRYb19nVVRJczBMUmpSQmJXdVpfQkZ2NkFMZVp5LVlxRS1CMGpBcnJPMTJGQmtjalZQNkxROC14R2tza2N0UjNlcGU2Rk5MXzJ1eG1oRE84NF85cDM2OHZlZ19HMUU3STViWDMtQkxBR0wzMGhvanB1TkFLSUVLVXFyVlY3TW90ZDlsU3VsVFRWa0R4dTZxTGNjQXFTWEpEY09QbTNKTm1ON0hsNC1GczRCamlrcDNvN0JUMVBFeDBDTVZibkl5Y3ZwSXdfMnhZYVlmc1dMMnRmVnZCR1U2TFJxXzRnZjA2SVRuU1JPTUJST0dBWGNjdmU3dHZZWnhyQmhZRkFUR0hYMnJrNlVMa0w1N2R6cS1rR2JPbjE1T0RKOW8yNGVNc2prSFpicndrYzFnMjUxVzRrQXBWeHNDd2xXWUw0eHVuc1l6b0hIYUpleU56UGZuOEdTWTcxaC0wRzYyUkVxbFJFcEVhOVNyNlB6SU04b1ZTTjdXYkFfcHhYOUt2b25JTjJzeDZqbFBnekw1WG44V3VHV1hFazDSAYAEQVVfeXFMTVNBTS1RaU9rMWVXWXJvLVFCTFFZU1IwRjNOdi12MzZhU2tNSU92VlhKS25nQ3RIdS1hRlFTOUlBOUxNdHlWcTU0TnpIcDRLNlp2dG5iaGlJa2dPMWVseksxWkNaNVNXT0tveEQ4S3JvUmNoUjByUG0yZ1Bwams1NmQ3eHNOVE8tYnlOXzhKaTZtU0ZGdTE2d25leTFTV3NmX2hjNmVndTFteWJaNHJHb3BYdWV2ZjNIOUxyZTNHM0g0ZF9nOXpUSEhiN2FjMDBITmstcU9ycHp3Njl4ekZpVGg3RS13SG96b1pENm83MzRfMmEtMXFTbkNIN2FJVXdHUzNQbi1uc3BjbDZlSFBoVkhKZW0wQ04tLU9Nal9IcnNkVDNMQVB4ckt6SHN4WmVMMVpQcURtRDcycXhVS1RfM1B0cEhxTUl3M0ItZmlyS1E5MGpiUlItLTZDT052NWgtc09hdTZRaEtqd01zS0E4cXNESkEtbERzU29rQnJmS0M2b0tncHktYTJCMXJxVzFrM0xfNWVLeDh6X1ZXYjJqR1BHLXhBNVYyUEFMMklRQTB0RG1sTlFFODJkYVZaTV9PcUEyaVZJTnRDZS1hcEpPTFpJanprbnpMYUZOQnY1UUNsZVRHSVBVenN6S2N4WUdXclpqOXowM3dpdTJ1VXhwYUE?oc=5",
-      "summary": "خلال اسبوع فقط..الحوثيون ارتكبوا 1093 جريمة في تعز بحق المدنيين&nbsp;&nbsp;العربية",
-      "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 17:35:00 GMT",
+      "published": "Sun, 20 Dec 2026 08:41:00 GMT",
       "category": "سياسة"
     },
     {
@@ -528,19 +440,11 @@
       "category": "سياسة"
     },
     {
-      "title": "اليمن: الحوثيون يعلنون استهداف ميناءي جدة وجيزان ومنشآت للغاز والنفط في السعودية - يمن فيوتشر",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4yY0gxSVd5TmhaY2h6RnhJay1XUTFZMm9EQ0tYVTU5N2hQVFRYY3htX1RKZ1U0cTBXckNneTdYSUYtUmFEcEwtajdn?oc=5",
-      "summary": "اليمن: الحوثيون يعلنون استهداف ميناءي جدة وجيزان ومنشآت للغاز والنفط في السعودية&nbsp;&nbsp;يمن فيوتشر",
+      "title": "محمد صالح الحربى: التصعيد العسكرى فى اليمن مستمر والضربات الحوثية تتواصل - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQZHRfSU1OaktUU253S0JqLWNsd2s2M2VfOXdBVWVERXJ6RV90SG9LeFUyWlg0VmJPa0loTmF5YUpldzdCdjNfdFRtYTFCYUZpMmQyaUlIRHdWbmdPMXVINGMzakxnUzJOeEpDR2ZXNnBmYjlJc1dVWWdyU2pPNm54WUUxRFJFR3dsT19hWHh1V1VTRkpfZmZKNUV6ZnVWZVduLXhjODFkcmxXdEk3ckc2UzZIVVFQNnBoTWd1QXlzQzdGMjlIQlZqQXBGbzJlUDJaSHRYRFlabUFLcElZRDZjTEpTb2dGb3ZfN0NtMlVieVU2N1dNUjZ0WFFjcG9vcDV0OWQ2NGlGa2NaNC1mcHQxR1N5T1JXNV94OVJEZG5JWWpNZjh6NlJfNFVsQk5sS29wRy1wYTloV0R6RHpzYXZJYW9YVUtxYTdiVWl1UE1zYVJSMXF6N1dzNjZKZlkxSFpQa3FLaHYzbDlJVEw5cmVLTUI2QjE2NWJmZDVNa2FkYjgwdEJhMHIzTU10TkFNWHRkQ2pGcnRHNmUwbzNTcVhadmNZdnhjV1NkMkR4M19qM0tKWTBhMlpZbXBCemN5bkMxSHI3dFpkRFprbmtkWnQyZ05MZ2tZejVBUE94NWtXSUZUQnJJdGxjd0k0Y2NobjNLbUMybENtMDdmX1pBYW1Ga0pVY2pONGVYaGI1YktWMEo1OVVkUjdFMWYwSEF0YmfSAZoEQVVfeXFMTjBfbTJnZ3JLc1ZTNHdIRFdEbmJkU1QybzZUU2ltMzRtSXZTTmhSd2paYTdVbTVEdE1McGpIZDRraTVfeEpqd3BheElHd0NKeEp1RjZKTWtZM1ZSeVV5aHdLWFFVSFlYTEVJWDVOdDhTUUtFMkwwSEpzZFBFSkZyWTRVcEN2ZFJhYlcwTmIwd1lZSWlNWHZlVmtrSmRDMnhsNlpDV2Ewa09RM0pCU2pfVGdGWWxvOU1sb3BlRG90TjJ5OFU4dlE0NHNldVV6UmpxbG9zejZhOHpYRmxmczBqcERURC1iSmk0WUY4WUNnbk5yZy1IbHlDZXZJVUJObndVVjNFbW1aUEt1OGNfZVFxWVJZZWFodFZEbEE5QzFrbTlvNHlsbWZrTFBGUDJIa0VveW1Fb0hqWTZQcW5wTnFXVUprbUNJdDNJUllzV3NFNlFBUVJPVmhfWVNCZnJDbmRyX2NaSnVDVkUwM0ZqbkFJUlJzN0RRM3BxMlIzX2Q1Y0NsWlp6QXJwdmJXMGtjVGI4VVBLRlQxdW9aMzBoSFBELTA4RnFleEhidTRha2pIeEJjM0dDdEo4SU1KMGhCaC1fRFBHQ0lieDhVWjRLX0VTakNHdHhRS3QzajZPZEh2RGdqcWF2YzBzUm5tb1BTSUhOOEhRQktwU2M4YllrOFNlazRYZ1ZwN08tamtacmVxbS1XTFFfMnJvaXNzQQ?oc=5",
+      "summary": "محمد صالح الحربى: التصعيد العسكرى فى اليمن مستمر والضربات الحوثية تتواصل&nbsp;&nbsp;اليوم السابع",
       "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 18:33:40 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "تحالف دعم الشرعية في اليمن: تعرض شركة خزين للغاز في جدة لاعتداء بطائرة مسيرة حوثية - بوابة الأهرام",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSUTJFcXlDYmVxaHlfQXdnZWx0SXRVRnBpN1JzYXRtTGJ1c1AySEZLNjc2dEtiRkc0ZHZ5VUNSMFE2MWlfZU9wbUZJX2x6ZFJ6NUtNMFBn?oc=5",
-      "summary": "تحالف دعم الشرعية في اليمن: تعرض شركة خزين للغاز في جدة لاعتداء بطائرة مسيرة حوثية&nbsp;&nbsp;بوابة الأهرام",
-      "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 08:41:00 GMT",
+      "published": "Sun, 20 Dec 2026 14:00:15 GMT",
       "category": "سياسة"
     },
     {
@@ -560,11 +464,11 @@
       "category": "سياسة"
     },
     {
-      "title": "تحالف دعم الشرعية في اليمن: نطبق قواعد القانون الدولي الإنساني ونتخذ كافة الاحتياطات اللازمة لحماية المدنيين - البوابة نيوز",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hN1Z5NjlJaHVHMjZpelc0bDVqS0hoeG13LXFaWEt5OU1zajNPd0MxRmd6WDhqSHY2MkliMm9vTC1fZWQ3bFFBLUJNWVM?oc=5",
-      "summary": "تحالف دعم الشرعية في اليمن: نطبق قواعد القانون الدولي الإنساني ونتخذ كافة الاحتياطات اللازمة لحماية المدنيين&nbsp;&nbsp;البوابة نيوز",
+      "title": "«التحالف» ينفي مزاعم الحوثيين بطلب إخلاء مدارس في اليمن - الشرق الأوسط",
+      "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNRFl1MlE1RDhOUlBOZFpZVWhoRlNWWG05N3lkV2dhV05ob1lidHhsZWJoX1p1bmZzWC1Sa2x6T0M0d25DNTdpTTJtUEwyUm92ZGRzZEU2djBmN3IzdFpUdnhaV2RGOFJMOTVocnNPWmpqT0hVZzBtUmRzbmlYZGxEcFN1RFEzWEZQUzJURGFKVko3cV9adXEtRE5ucjQyRzFvTnExclB0WXg1MUxBdDZ1Zk1JcFRFejgzbXNVeW1LRHhHTDFFaFp6NlRXT2o0dG9KTDRvR0h4eXNWVXlXVl9UUFNIcVFrRnJtbHYwRXpaNkJkS05QeXNfWk9ZNW9iZ28wQmpaRUhDNDJpOGlUX3RadUkwZllFenJoTEhrVzdMbHFhWlZlWDFobmlXd20tY2hWb2RoQlQyS0ZUNExjRzFhVWdnOVE5VVA5NmVjTGxXNmE0Rk9XTEdJU2ljZ2F5WjduMm1BWjVad3NXd2FLRFFGUkR3Y3dTYlVsS0NpczAxY3hKbHZjUjRRUlRKWnNndlU3MDl4ZWtxMHVUZnAtRGI1WUZjSkFidVdMaHVvRHVHNTBQel9LSnFsUi01NmhHQktIUkN1cWM4T1BWQ01DXzRDSUtuRVZOUXRTaGZRdEFDUHQ5eDRtcjJJM2dkZ0oxY1MyODdDNWRXMGVkemFrdW81MUVNb3BQNzlmeEdIZFVyWWh6ZTA2YlE2WHB6dmVvWXVIOXl6VTFaNVk2UVpSOEJCdHVqNTZmajZTUWMyNS05bE00c0tpRnJF?oc=5",
+      "summary": "«التحالف» ينفي مزاعم الحوثيين بطلب إخلاء مدارس في اليمن&nbsp;&nbsp;الشرق الأوسط",
       "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 00:28:00 GMT",
+      "published": "Sun, 20 Dec 2026 00:27:00 GMT",
       "category": "سياسة"
     },
     {
@@ -576,12 +480,12 @@
       "category": "سياسة"
     },
     {
-      "title": "تهديد حوثي بشن هجمات على موانىء سعودية بعد ضربات \"رأس عيسى\" - CNN Arabic",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaUFVQ00yT0ZUcWYtbGFwNGdzYlRxbDZLeVRidVlsZnk1Y1BZT19LWFprUEtERzFBMUZ4S2o2eHFfRlUyaXJlRTNZUkplV3hkMGxIdlowY1VDMm1ic2RnZmVMWDNSVzJfRFZzX0YxY0plMUJ6RWNic0lkaGVIblRIZE5VbEpXZm9qMVhNVmVpQWNaV2NrNm9ON3g5eGp2OHJoSG5remhIVHR4eTRETENtaFVuOUdrbk9ocHBTby0xUDVwUTVnbnc?oc=5",
-      "summary": "تهديد حوثي بشن هجمات على موانىء سعودية بعد ضربات \"رأس عيسى\"&nbsp;&nbsp;CNN Arabic",
+      "title": "اليمن.. اشتباكات متواصلة في 6 محافظات والتحالف يعلن استهداف ميناء رأس عيسى - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPbW95Q1JaSU1uS3F3UHcxMXY1UEFXTkJQRFZLX3RubldHVjhGNEpLdDlobHdnRjZEaXBId3N1VGZMNngtTTRmZHBSclJXMjdMV2I4UHMwSk1Oam1kRFRRRTBfMWRpbF9SYTROYWpUSkhXWDhaV0xOSnJ0eC1HQzZVTHJmcnlNbklLcmVEanItTDdNd3AtTk45Zm5zTnV6MXgwX3lCTjhBa19uZnN3WjQ4NnRsZmtwaktvRndUc1BKcDlZR2cwUmhEeDBEQmVWUE1xV1hXWTN4SHhHUGVNOWdmdHZFMDJmR3k0WmxUOEV6UEJ1djBGVTBLbnNEVGdrbnBxMXNGVWlncy16cTF5MEYzWE12eVBkZl93WnpaX0VaNmNOeUYwaV9IbE80SGQwalNxVlk5T0RER3VuLVJCdGFuNWlOUlduMFZFUlQtSUZLTQ?oc=5",
+      "summary": "اليمن.. اشتباكات متواصلة في 6 محافظات والتحالف يعلن استهداف ميناء رأس عيسى&nbsp;&nbsp;الجزيرة نت",
       "source": "أخبار اليمن - Google",
-      "published": "Sat, 19 Dec 2026 19:54:09 GMT",
-      "category": "سياسة"
+      "published": "Sat, 19 Dec 2026 18:44:36 GMT",
+      "category": "عاجل"
     },
     {
       "title": "«التحالف» يستهدف مصادر حيوية للحوثيين في ميناء رأس عيسى - الشرق الأوسط",
@@ -592,51 +496,27 @@
       "category": "سياسة"
     },
     {
-      "title": "اليمن.. هجوم حوثي يستهدف محطة كهرباء بجازان ومواجهات عنيفة في تعز - الجزيرة نت",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNa1l1eGd2NkowYnNLdWdFMGtwZGR5aTdMcy1IelUwNXRzcGNXd0lxUjdxejlxM1BQZGtSWWxmYjhVMmxRelBmbzRyRjVHellaVnlhc3dwdkVCYjVuVmRoZ1g5eEczTU5SZzdLT2d2OUVtTk1zUG4ySVlMbFZtV2gxUWg4Vm1NLXJvc1ZNeVdJY2RhUkppUUdTNVRLUlhEZmxSRjNoR1h4RHUyNTU1dmY1emxfVkRSZVRwZDBvOUhSLUJHWWd1cnhOZ3NPVXdTWnN1TnlGeGliblhQSzhJekFMZ3VvQXVicnNpNndibG50ZWFfMWxyR1U0NlRmYWUxcGNKQ1lHSnMwZFV4b01TLWl5RzdGOFZTUGx4Q08xTHNoX2t4aEFmTWYxdFBzclpVNE4wUThCU3Q1THJzWFpDTTJULUJmTEhLX29H?oc=5",
-      "summary": "اليمن.. هجوم حوثي يستهدف محطة كهرباء بجازان ومواجهات عنيفة في تعز&nbsp;&nbsp;الجزيرة نت",
-      "source": "أخبار اليمن - Google",
-      "published": "Fri, 18 Dec 2026 18:52:04 GMT",
-      "category": "عاجل"
-    },
-    {
       "title": "أطفال اليمن بين خطر سوء التغذية والتصعيد العسكري الحوثي - الشرق الأوسط",
       "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxQT3V2ZU1uNlR6d21MWFhUOHhyazRRcHhkLUJNQ3Jzak94dnR1X21BdWpiTHZpNlZ2Y3A5c25WY001RWVEeXNnZzNSdW0ta0txb1JKaHV5WWNBWlBZalUweEd3c2RSMXdBWk4tTjA2WW9HbTJyQ2p1UXpLdEpxbTVCZ21hRlV3bkphVVdKUlJGNXBWXzI1YnVLQ2k3RUZQRzVqVDd0Q0d2cEdXTWo2Nnk2SWh4dlhNanJwdFhlY1d5b2FSQ04xZnVGYVpxMm1vTFh4cm1UYjZNLS1KYlJsa1d6NDdMamNONDZDbk1BbjFwVWdQYWdFSV9vclVXeVhmUjZHODJaZFhZYlotdHhjQlZzZDl6RmQxMk1yaFpQbmdRR2R2dmRDbFFwSkJWSUJDUWlHUnFPRlFoTzZ3b3RwSVVmNVNYeGdlazJtSnpKVXUwck9fUWliUWp4RzJXMnpPMVl6bm1BYUtrbFZoUkJ1N0tYcnctNzlYNF9jZXY0ZkxMVTJ2eWt0QjZhZnpaWWZDN1F1ZUV1MXMtT0NjdHdkVUwyRkh4MWhPNkNwR2QyYjBWLVZ3d2hGTTJnb25uUnZUUXJUZVJWVFNfZlA4cnk3elhFLXRnTWFFcF9IREFkQ2JHV3RhNVdUTGZtdmJBRnV3d0RBV0RVTkdXQjRVQWFjTmE5OXZ6MDJEZzVFUTFPSDNIdUQ0WUhfTjV4blF5aklQcFNRQXdzb1Rn?oc=5",
       "summary": "أطفال اليمن بين خطر سوء التغذية والتصعيد العسكري الحوثي&nbsp;&nbsp;الشرق الأوسط",
       "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 17:00:07 GMT",
+      "published": "Sun, 20 Dec 2026 11:50:00 GMT",
       "category": "سياسة"
     },
     {
-      "title": "اليمن تدعو مجلس الأمن لإدراج قادة الحوثيين المسئولين عن حصار تعز ضمن قائمة العقوبات الأممية - بوابة الأهرام",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54UFhmRU1wX0tfc3FRMXdFY3l0N1I0U0FadXlvSDR4MnlNVHoxR2xkRFkzdnliRTRXVTdreGpRQTNQU1JTTnVqNmpQekNPalk0b0FmTERn?oc=5",
-      "summary": "اليمن تدعو مجلس الأمن لإدراج قادة الحوثيين المسئولين عن حصار تعز ضمن قائمة العقوبات الأممية&nbsp;&nbsp;بوابة الأهرام",
+      "title": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية - https://www.sabanew.net/",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRLWlfMlhuaFh6M0sySkFoZ21fdVlGV0gxS0xTZXhiV2RFb2xYejZ3UmhlMUxBVk1hck5kc1ZGZ3REWXZ6TzBYUkc4S05SM0lh?oc=5",
+      "summary": "اليمن يشارك في المؤتمر العربي الدولي لتنفيذ بيان عمّان بشأن إعلان الدوحة السياسي للتنمية الاجتماعية&nbsp;&nbsp;https://www.sabanew.net/",
       "source": "أخبار اليمن - Google",
-      "published": "Sat, 19 Dec 2026 10:27:00 GMT",
+      "published": "Sun, 20 Dec 2026 21:59:56 GMT",
       "category": "سياسة"
     },
     {
-      "title": "اليمن: وزارة الصناعة والمؤسسة الاقتصادية تبحثان ترتيبات إقامة المعارض الرمضانية - يمن فيوتشر",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nMUM2LXdPOUNCWlp2aGN5QkRSY1RBOW1Ha0RrZTY4dTZUREJrbUxQQ1NmZnR4WVRJMk1BYkxjdUkyOHVma2pBTGhB?oc=5",
-      "summary": "اليمن: وزارة الصناعة والمؤسسة الاقتصادية تبحثان ترتيبات إقامة المعارض الرمضانية&nbsp;&nbsp;يمن فيوتشر",
+      "title": "من سوريا إلى اليمن.. سجل إسرائيلي حافل باستهداف البعثات الأممية - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHJucGdUUnpaeDJBam1pczJiTkJDQUdPT2VNVEU4UkdmcllxZHZuenFfLU9KUWNFYUZzNVp6VUJrTWd6S0NaRTZLUnFtN3FTTTBCSUhuZkhhdXVGSm5wN3pCOW9WRUpoU1h0LVFwSFF1RkZ6TFU5N2ZtdkFHbFAxa1ZveWVpeGVOSUltdXg1SGpMMlpfczFpOTducW4?oc=5",
+      "summary": "من سوريا إلى اليمن.. سجل إسرائيلي حافل باستهداف البعثات الأممية&nbsp;&nbsp;Anadolu Ajansı",
       "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 17:43:34 GMT",
-      "category": "اقتصاد"
-    },
-    {
-      "title": "\"مسام\" ينتزع 4,297 لغماً وذخيرة من اليمن خلال أسبوع - العربية",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQU2JwaDJTVUxEUkpVRk1oTWdhamg0YjNEdG5jdXBCYmhHQkxfd3E1cUxVRjJwTnk5bEQzTGEzS2xZQi1Ga1NVb1V3c05WZ2Z5dlA2X2Q5Z2tIMkJkQkRsSEV3R1I2QWJKaHlPa2R3Nl9IbmFQS0pOOFFMUjFPek1UOC00OWtPOEMtYnBaQzE3T2dvWUpuT3h2Z0NDVmZJbEU0MEctejVET2tQZF9CTzVoUU1KOFVTbS1EazUzczNoQUF5WHdKUzFKX1ZkeGRMSjJUaGtnVzJXNW9RdW55SXA1UkFOYkR6eHJ6eDR0ZUE0cVlaazR1SHJGSHFXSkR2VEF2R21JaEpQZVhZcnJUSnFnQXVvWGlaVnFJbFd6YnB0Z3M0QjlBYWx0UnRXS29oR0JwUGVmZzZQa09MU2FWeXVxb0ZNRkphYXVVYmlqNDhDbjVSMkctYzBXWWVyQjdKLWlzbVVUeV8yOE9WYU1XV2pjTXYwWGRoRy1OaXBlSDB6Z0l4VmJhMlp3WnlKUnRJc3gwYmk2TF8yYm5WTG8xcFBoZjdEeDNQZ1Q1SXA5Nmo3MjRSeVBLWDNUbXlRV3kyMkHSAcQDQVVfeXFMT0Q2M2tXbXF6cHNvVFM1aTk5MzU2Z0xwNU5KOUdPbkRjQUhfcmxCSDBsaWpUSHdRaGZqeFdPN1k3VmlRSjBwdW5haXhBRHdaZWUtdlhKNzY0aHQzVDZyM0dIT3UzN3Z2dURZYzA2S2RMc056NnRwRW0tUzdsdEtDY05ORDlhXzRVR2MzVUVnWUR1RmUwMFg4YmFTbVNMU3Y4c21HdkJrcDZDNl9rZkFJcF9HejlvYVF5dDh3X1pnZkhuVFJvQ0lyTzNrb3FIeXpBZmRtdGswYWdBWnlYc1ByZ1ltZ1VsWGZNZzlSb2hjaGJGcy0yOUZ1bmRWTWVIZURFcm1QWUNYcHQxVmJKT3ZJZHZRdlFtTHVkdE5OSmxtTHB5VUU1MnV5Z0NzRkdqMk5aQjR6SDNoU3pxMVB0LTZuMzZCTk1PTXNFdnMwWlpyTVlMd0dzcFFDeXYyRzViTDNMNVZVc0d5bTBfOENZR1plUm8wakUtbEtiZ2NRd3RMdEZyaTlCaTBBMDQ0RXhZbS1vR3pPUkxSZWRFQ0tnSXRKTTFnVnQxMTNTM2JtODMxWjQ4VF9WVFY2bDJBak5NZS01Z0JuYmU?oc=5",
-      "summary": "\"مسام\" ينتزع 4,297 لغماً وذخيرة من اليمن خلال أسبوع&nbsp;&nbsp;العربية",
-      "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 13:59:49 GMT",
-      "category": "سياسة"
-    },
-    {
-      "title": "مقتل مشمولين بصفقة التبادل في صعدة يعقد ملف المحتجزين في اليمن - العربي الجديد",
-      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQSjltWm1iWk43ajhZYVRNZzBCcTk2ajlmSW84dVNyLVBSTHJuWE5USTNHQVlsVWQwc2dPQWZHenU4UmptWS11dDNZYkRSU1pweHhXakN6UVRSRTgycWJrYTF5OUlpbWpQLVhCMzcwQWVNZVl2ZWRzYTA1ZDE4RkpGV1JVdE93aVQwd2tCMUZ5LWh0ODlyR1VFQkpPSkxrMkkycThnOTE3ZHhkbzZUcl9taFdhT3FibExubjlBS0M0VF9pZGZrQzVXVE94U0ExLVJPX2czUnJfTDRweFRkMkJrS2Q5QUtpUUpYSmZlWFdTbThUSUdMbG9qNTR2MlVwV1BBcHgxT2tRZVBGWlh4a0RnX2owR3JKY3BNVjJoNTZnV192M3lxVFNCVHFvcWxNbU4ydzhNd3JZdDJ3VkxzZEhYdEI5ZTdFbzJfa00zQmFCR3lCZGhSM2gwV3FpdG5nWk55ZVFWd003aXhRS2VNd21jS3g1cUpCSXh1M3dReEMzNVFuYnhxLTNvRWZKZ0JaTWkzWVVvaV9Uc1RXeEhsbnBjR3RLV3AzeE43UEJERm9PZWMwNDJQMWJMLU9BMjdUZHF1Vjl3SVFWUjMzME5aNHpWMFhxQzRlellGMDBJaHFpXzFiQXpmRGdKaVBMdUFxU0Z0U3ZB?oc=5",
-      "summary": "مقتل مشمولين بصفقة التبادل في صعدة يعقد ملف المحتجزين في اليمن&nbsp;&nbsp;العربي الجديد",
-      "source": "أخبار اليمن - Google",
-      "published": "Sun, 20 Dec 2026 13:52:32 GMT",
+      "published": "Sun, 20 Dec 2026 10:30:02 GMT",
       "category": "سياسة"
     },
     {
@@ -645,6 +525,38 @@
       "summary": "تحالف دعم الشرعية: ندعم كافة إجراءات تثبيت الهدنة في اليمن&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
       "source": "أخبار اليمن - Google",
       "published": "Sun, 20 Dec 2026 02:05:13 GMT",
+      "category": "سياسة"
+    },
+    {
+      "title": "أين نخوة العرب بعد حرق النساء نقابهن في اليمن؟ - عربي21",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOUGVuUkNIMHk2RGppcWFDNXVNSzliUHRkVC11LXZfTVFQczVPX1RiRDlpWnZoN1l2dVlWVzlBMzZPbHdYSklWM2gxT0t3OW5XaE5fNk5SX04xcTlPWEZLNnN6Q1c1d1RnNHBVaTlEdG5fZEtFTG1OaTRsMGdtUVNOMTJtdmpjMU5rTzg3T1FiRFI1cFZ5ekVaU0N4TnA0WGpEakZORzQwckZSOEtqcFg0UW5yQWE5bzdOaXFMS0MyT0xBZ1lUR0NtYUF6akVfd0pqd0VwWTBNV2dOTzViQ2JlTmQzb0xLeDFTZUYzUXh4MkphN3RrMHhkM0swNV9hRmhucHRaWGVhZmdlNmxJZTVFNldaZjg2aDhqaTFydHBycW5UOWdBY0MxYzlsc0VEZ1loVmRvTnhTZlM0Ukp2Nko4UVg5Um56Y0ZCSUxIWlIxUXUwM2VUSy0xUjFvc25hMG5KM05yclFfTllJMTRLREdRV0s1S2lkSWs0dXlXMw?oc=5",
+      "summary": "أين نخوة العرب بعد حرق النساء نقابهن في اليمن؟&nbsp;&nbsp;عربي21",
+      "source": "أخبار اليمن - Google",
+      "published": "Sun, 20 Dec 2026 14:01:00 GMT",
+      "category": "سياسة"
+    },
+    {
+      "title": "عملية \"فجر اليمن\" متواصلة.. القوات الحكومية توجه ضربات مركزة للحوثيين - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOUks0T0JrZmdKYW9BZVhUbHp1YW5TMy05SGNFWUxQZ0FkVnI2aFdvSHBFaTdvQkJiWFdqVlNqeWRGUEg3c1pUY2syS0JkX0NyYnBsQUp3dzJxYlNMTzdDaW4za2Z2dU9sSmQwalJnbHU4bTVWUGxmQ2stUERjOUc2MmdXazVKM2lJa2U5dHFnaGp1MXZhY1dxZHJPMGhuUXh2X0lUZlB6cmMzOWRwM19wM2RRcTNuazQ2YTRrS0RCTW5YaDd6aldOQmxvcUVQOUtueFVMR3EtREo0Y0FwQTZXNW5KZjNkU3ZYOVVrUlY1UGtsaVdwVjdNTEtEQWZyVFB0djJhU1pvZjVRXy1xb2F3QmVTTFh2NXFncHItNmE0MWtTRVNHdUtUTTZ2VUN3b25IRVRKaWdOVTJvWkNrYzZxNnN5SVV2bk1rVmNnUG1JZ19ndERneWx1MDNaWkNzRmdsM1dlcDhlclhfTnFUUWc3YVY2VThoNFFHWW0tYk9KcWNKUXVsYzd2emFaRVd6bThxN0dlZVJyYnQ2aGk1VWFHQzZnNW0wakxFcW5zUzhOOWN4Z21ScW5iUWcxRElWVHpaRGRqa19EOHREOEVnQnAtcU5TQlBmVjhyYzRVY3hTMFBxT3h3WnZIMnFueVh2a1F3Q2NTbDZZeHBISUdpUTFqSkVBNXBVbXdDU2RnQjFld0wwSWdBaldOMTROdmxHREJqQzVBVkZ1MNIBogRBVV95cUxNZXBLOTBUZk16M0w3QXIydWZGcGpjSFNPc3VIOVFoZnB2SmRqOUR1RnJHRlYxVUdJZC1mSG1HdF82Q3FnRXZtN2NqMkt6aEtFZlFZSlZpVXN5MFJXSHZuaVFWaWRxSkdMd21UejdETnJpWlZ2c2RHcWRCV1BJeHQ0SjkyMnZhTWg4Mk84andXOUdXOHJ5WVFvaFVYTG5GTThZazE1Z2JPOGE4NERLUzRmbUlhOTJ0bHRmWFdEVC1ybnNySjFJQXEtNGFzYmF1LVJJVWhZR3pybWtPRjFrUjFfcU1TV3o5TThwMDY4TXE3TGI1OXVvdzU5WnhOdFpoaVVNWjNmQmMyT2FRSE5CaXczTVlpY3hJQk96WUc5NG43ZXQybzFvX2dhLS1LYnJnLW1OakxiWVQwYVptekpYZVhRX0luVjNoX1VlMW91VUpqdDdKb0l3UlBQZXVZQ2dybG9sRnRTckJvWnd5ZG1OdkpVTnhmSC1NaTE3RDZQWDFaRTIzSHBOaG8wbHRDVk5WYU5uS3FnN3dOVHBRYk93cUYwMUFkN25XOFVBcVR5WUI1emFydG1lYjg0YWlRYWlXYVZIS0NLRjJVM3lfaG9KTHYzWEtLczVob001cFgtcE14XzNibkFfUXVsdmwzU1BBdS0tU0ZlMkZtazlDa0VQOTJDaVdoci11ZDNTanB6aWQ4VTRNWlQzRXBRaWw5QXo2Qk0tNHc?oc=5",
+      "summary": "عملية \"فجر اليمن\" متواصلة.. القوات الحكومية توجه ضربات مركزة للحوثيين&nbsp;&nbsp;اليوم السابع",
+      "source": "أخبار اليمن - Google",
+      "published": "Sun, 20 Dec 2026 18:43:00 GMT",
+      "category": "سياسة"
+    },
+    {
+      "title": "اليمن | تصعيد من رأس عيسى إلى تعز وتهديد حوثي لموانئ السعودية - العربي الجديد",
+      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQZ2JsU3VkUkhhSTFyN3U4aGh3bktweTAzeDBiNnp0VjhmLS0wUFkyVDYtSlJEU3dUN0xOSGVKbW1QLXVTWXFiOUJLSFNHakk4cERKMlIwWW50RXdEc3N2YUt2T3NUYm02c1RFQ0FXcktnckllMUdJZVVrVGpNb2R1MkJvTFdkeGRiR2FXTVNoNXQ5d0IzY3ZBdk8yeXBKMGFBY2tpVjAwVlFWU0tBbU9sYkFuZ01zMTA0eW00Y2pYMk5zX2E4Vzc0X3U2YklKM045NG5vS0hQb2duZl81SjhNUV91ZGx4endDay1mSmZ2TmNTbG0tYlZtX2Z6dDdUQ3FFWFZ4SWNyQzB5eVVrLTVrZ2RNWVlwMDZoU21Bd0xRcS1HRUF2VUJZUGpHREFIR3NBMnhlWGJQT1l0ejUtNnBvSHc4V0FnNG9hRXBFMnpMS19FNDFHTDdRbmNiYzVfSjJCSWtXY3F6X3dKN2xjX1lSSE5rVnRFSEtOS20xcE9na3BUVWNVX2FtM1ZWZFVYYnk1MFlUcGpkcXpValgwMFFiek5ZY2VvMDZqVXR3bHlYZ1RYdGxWMVY5X2pOUWhqY1JJY083WnFvYTdyX0lvaVI1ZU9qLU5tT0xTYWRTVk14LTbSAeYDQVVfeXFMTXhMRGQ5cEZMRFFwS0g4ZHhQU2hTUGkya05yQm9EdEg4djBnUHhMNkoxenpCcGNlWkt6X0c2Y0g3NGp0c1N0ZnA4ZDU3ZUZablA0Y1B1ZDYtaFZURUlRREp2eHVyeDdLdG1mWDFEcFNEejFSTUZkcE80U0dqbnBrOEl0WS1iVjB5REZKTjRXbWpHZXZsTzZSa210dWNxTk9oNnVWbUFpNXZGRjIteU5rSDZPTHRNcUJ1V2xiZWFBVlJJVjBHLUlaZURzYjRiQlRreW85RmJvNVg1bHNVV2stM2ZweTJuQ3lLRmZHcFBWb0tMNlRKMzgtUXdZY2xXaTM5QmFHcGo2VVgxcWZLWlZhVVo3YnpnUkpHQVIwbk9sU0czSVZsR1pBS1M5eHZKUHJOZHRWMzQ2LUhuUDdBYU9faklUbXpEcVBSZE5fcTlEMm5xTWc4SzREYjAzRHFvUV9uckNfLVE3YXo4V25QMDNTSWlaY2wyTFQ5Ynl2RVVLcnZBcV9MZnI2c2RKMzZ0eGIteTUyMWtRdWdSRkNCOE9iSkMwQXIzYl95S1NMazhfV1psX3VwMDc2YUZFTWZzQ3RwTTRUUDlpejFlTkx0NkFFWGdreTEtR2pQLWtuT2RmbWRjOUpXNTZn?oc=5",
+      "summary": "اليمن | تصعيد من رأس عيسى إلى تعز وتهديد حوثي لموانئ السعودية&nbsp;&nbsp;العربي الجديد",
+      "source": "أخبار اليمن - Google",
+      "published": "Sun, 20 Dec 2026 22:37:11 GMT",
+      "category": "سياسة"
+    },
+    {
+      "title": "حين يصبح الحرق علاجا... أطفال اليمن بين النزوح والكي - اندبندنت عربية",
+      "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNLVlGbTh4QnBEX180cXRBc3BoOXd2eWRCMFdpd1VJSUh6Z2VzWjZEN01IWlVjOTFzSDFkcm4zUHJfbjFWbXMwTU9HUl8tWm5NVVpYTzN4VHRsWVdPZExJZV9pbGpaU1FDMVVJMTBtS3NhT3lkYXFnNVhJdDJmbUo1ZkNRMmZnb2VKSmJiYXhfSmFQN1ZvTHZwbDBsS3dmdmZORER6emltS1gwRVdBRlNqdFdlTVYtbHl4R1VTX2pxbTZzbTdhWVl5dWNrMHc1UzFCRVY5a25IdFJHT3RFeHVKTWpKS0hTTzN4c2E4cENXdXZFN3BjYlhfTkY0WGNudVV4Njc3ajgzejlBNzZtVERoYnVWcVotRDJVMGRvQ1FKRnVBTElId05PdGVCY2NseUVCMEJ6Q08tWHNMZEdUTHpIVUFIcWJMYTVvVV9PZUtBZTlreU0zZWIzU0UyMVphREZmb1hNZ3o3di1RVTdEYVd2Ni1SeW53bHlpaDB0RVlmenpia3phQjlVWG5OTGhQR3p4VmRTcHFPeTVyckFjUm9WUDFfZXcwOG9lbGVuWDQ3MDJsX2toNkN4Z0IyQ0w3MzFpQmNFbkl3UG1GSDFRMjY4RHBpTDVEUmJwemtmVng3S29SZkxBeGkwX0hDb1Q5VkJiczltR2hKSGpRNlJFb3V4VG0tRzFmWlk?oc=5",
+      "summary": "حين يصبح الحرق علاجا... أطفال اليمن بين النزوح والكي&nbsp;&nbsp;اندبندنت عربية",
+      "source": "أخبار اليمن - Google",
+      "published": "Sun, 20 Dec 2026 10:32:47 GMT",
       "category": "سياسة"
     }
   ]
